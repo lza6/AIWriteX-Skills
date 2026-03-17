@@ -1,0 +1,38 @@
+{
+  "LinguisticFingerprint": {
+    "description": "语言习惯较为简洁直接，可能偏好使用成功故事相关的词汇和表达方式，如‘成功’、‘故事’、‘整合’等。由于样本较少，无法确定是否喜欢设问或使用成语。",
+    "examples": [
+      "Success Story",
+      "Integration Test Topic"
+    ]
+  },
+  "EmotionalBaseline": {
+    "description": "情感基调偏向中性或积极，专注于传达成功和整合的信息，可能较为客观和务实。",
+    "examples": [
+      "中性",
+      "积极"
+    ]
+  },
+  "NarrativeStructure": {
+    "description": "叙事结构可能较为直接，倾向于通过主题明确的内容传达信息，如‘Success Story’可能采用故事叙述的方式。",
+    "examples": [
+      "直接叙述",
+      "主题明确"
+    ]
+  },
+  "ValueKeywords": {
+    "description": "核心价值观可能围绕成功、整合和测试，强调成果和效率。",
+    "examples": [
+      "Success",
+      "Integration",
+      "Test"
+    ]
+  },
+  "ProhibitedPatterns": {
+    "description": "禁止模式尚不明确，但可能避免使用过于消极或非正式的词汇和语气。",
+    "examples": [
+      "消极词汇",
+      "非正式语气"
+    ]
+  }
+}

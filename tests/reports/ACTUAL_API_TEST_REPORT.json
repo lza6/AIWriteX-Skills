@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-03-14T00:41:38.629748",
+  "summary": {
+    "total": 15,
+    "passed": 14,
+    "failed": 1,
+    "pass_rate": "93.3%"
+  },
+  "errors": [
+    {
+      "test": "llm_client",
+      "error": "[API_ERROR] Unexpected error: [API_ERROR] API request failed: 404 - 404 page not found\n - Details: {'status_code': 404, 'response': '404 page not found\\n'} - Details: {'status_code': None, 'response': None}"
+    }
+  ]
+}

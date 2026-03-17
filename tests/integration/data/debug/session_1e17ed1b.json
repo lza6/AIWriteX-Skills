@@ -1,0 +1,17 @@
+{
+  "id": "1e17ed1b",
+  "start_time": "2026-03-15T21:40:49.599808",
+  "end_time": "2026-03-15T21:40:49.600332",
+  "issue": "测试问题",
+  "steps": [
+    {
+      "timestamp": "2026-03-15T21:40:49.599808",
+      "name": "测试步骤",
+      "result": "成功",
+      "details": {}
+    }
+  ],
+  "findings": [],
+  "solution": "已解决",
+  "status": "resolved"
+}

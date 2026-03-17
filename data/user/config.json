@@ -1,0 +1,9 @@
+{
+  "api_key": "sk-1df10e72ec86d26d7a603957da34229f",
+  "api_url": "https://apis.iflow.cn/v1/chat/completions",
+  "model": "deepseek-chat",
+  "image_api_key": "ms-demo-key-123",
+  "image_provider": "modelscope",
+  "wechat_appid": "",
+  "wechat_secret": ""
+}

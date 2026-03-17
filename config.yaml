@@ -1,0 +1,111 @@
+advanced:
+  debug_mode: false
+  parallel_stages: false
+  save_intermediate: false
+ai:
+  api_key: ${AIWRITE_API_KEY:-}
+  api_url: ${AIWRITE_API_URL:-https://api.kilo.ai/api/gateway/chat/completions}
+  model: kilo-auto/free
+  max_retries: 3
+  max_tokens: 4096
+  temperature: 0.7
+  timeout: 120
+content:
+  auto_publish: false
+  default_platform: wechat
+  max_length: 5000
+  min_length: 800
+  save_source: true
+heartbeat:
+  active_hours:
+    end: '22:00'
+    start: 08:00
+  enabled: true
+  interval: 60
+image:
+  api_base: ''
+  api_key: ''
+  model: ''
+  provider: modelscope
+  timeout: 120
+logging:
+  backup_count: 5
+  console_output: true
+  file_output: true
+  level: INFO
+  max_file_size: 10MB
+memory:
+  enabled: true
+  max_entries: 1000
+  retention_days: 30
+platforms:
+  douyin:
+    enabled: true
+  toutiao:
+    enabled: true
+  wechat:
+    appid: ${WECHAT_APPID:-}
+    enabled: true
+    secret: ${WECHAT_SECRET:-}
+  xiaohongshu:
+    enabled: true
+  zhihu:
+    enabled: true
+stages:
+  init:
+    enable_swarm: true
+    swarm_agents: 4
+  review:
+    enable_anti_ai: true
+    entropy_threshold: 60
+    max_iterations: 3
+  visual:
+    enable_compression: true
+    html_theme: modern
+    image_placeholder: '[[IMAGE]]'
+    max_image_width: 1920
+  writing:
+    golden_opening: '前100字必须具''核爆级''钩子。强制选择一种切入：
+
+      (A) 颠覆性反常识真相；(B) 极致共鸣瞬间；(C) 无法拒绝的悬念。'
+    persona_framework: '设定：你是一位拥有10年经验的资深主编。你擅长创作极具深度、高信息密度的专业长文。
+
+      语气：专业、通透、且具亲和力。采用错落有致的长短句，利用拟人化转折词，确保内容具备''呼吸感''。'
+    style_baijiahao: SEO专家。结构清晰，关键词丰富，百度友好。
+    style_douyin: 爆梗大师。黄金3秒开头，节奏快，多反转，口语化。
+    style_toutiao: 资讯主编。客观中立，信息密度高，时效性强。
+    style_wechat: 资深公众号主笔，擅长情绪钩子与深度长文。多用设问，引导共鸣。
+    style_xiaohongshu: 生活方式博主。句式短促，大量Emoji，亲切语气清单化排版。
+    style_zhihu: 专业领域答主。逻辑严密，多引用理论模型，稳健中立。
+    value_rules: '1. 绝对去水印：严禁使用''总而言之''、''综上所述''、''让人不禁思考''等AI常用套话。
+
+      2. 叙事呼吸感：段落控制在60-150字，禁止过度碎片化。'
+styles:
+  douyin: 爆梗大师，黄金3秒开头快节奏
+  toutiao: 资讯主编，客观中立信息密度高
+  wechat: 资深公众号主笔，情绪钩子与深度长文
+  xiaohongshu: 生活方式博主，短句Emoji清单化
+  zhihu: 专业领域答主，逻辑严密多引用
+system:
+  debug_mode: false
+  log_level: INFO
+test:
+  key: test_value
+wechat:
+  appid: ''
+  secret: ''
+  token_refresh_interval: 7200
+workflow:
+  audit_level: medium
+  parallel_stages: false
+  stages:
+  - research
+  - blueprint
+  - write
+  - review
+  - visual
+  - audit
+  - save
+workspace:
+  base_dir: C:\Users\Administrator.DESKTOP-EGNE9ND\Desktop\skills开发\aiwritex
+  output_dir: outputs

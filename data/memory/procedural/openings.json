@@ -1,0 +1,128 @@
+[
+  {
+    "content_hash": "00e4080e",
+    "content": "🌙 **凌晨三点，你为谁流泪？那个让你心碎的\"作者\"可能从未存在过**",
+    "context": "2026年AI写作的技术爆点",
+    "platform": "wechat",
+    "usage_count": 1,
+    "effectiveness": 1.0,
+    "tags": [
+      "promoted",
+      "discovery"
+    ],
+    "promoted": true,
+    "created_at": "2026-03-14T21:41:07.319972"
+  },
+  {
+    "content_hash": "25ac66be",
+    "content": "《当文字开始呼吸：我们与AI共同书写的时代心跳》",
+    "context": "2026年AI写作的技术爆点",
+    "platform": "wechat",
+    "usage_count": 1,
+    "effectiveness": 1.0,
+    "tags": [
+      "promoted",
+      "discovery"
+    ],
+    "promoted": true,
+    "created_at": "2026-03-14T21:41:07.523444"
+  },
+  {
+    "content_hash": "247d9854",
+    "content": "**当机器学会流泪：一个关于创作、灵魂与未来的故事**",
+    "context": "2026年AI写作的技术爆点",
+    "platform": "wechat",
+    "usage_count": 1,
+    "effectiveness": 1.0,
+    "tags": [
+      "promoted",
+      "discovery"
+    ],
+    "promoted": true,
+    "created_at": "2026-03-14T21:41:08.098515"
+  },
+  {
+    "content_hash": "30bab910",
+    "content": "[[V-SCENE: 人类作家颤抖着删除文档，屏幕却自动补全她从未告诉过任何人的童年创伤细节]]",
+    "context": "2026年AI写作的技术爆点",
+    "platform": "wechat",
+    "usage_count": 1,
+    "effectiveness": 1.0,
+    "tags": [
+      "promoted",
+      "discovery"
+    ],
+    "promoted": true,
+    "created_at": "2026-03-14T21:41:08.536181"
+  },
+  {
+    "content_hash": "1c0b844c",
+    "content": "[[V-SCENE: 昏暗咖啡馆里，人类作家皱眉删改第27稿时，AI突然把800字草稿全部转成灰色——这不是故障，而是它最新学会的\"创作暗号\"]]",
+    "context": "2026年AI写作的技术爆点",
+    "platform": "wechat",
+    "usage_count": 1,
+    "effectiveness": 1.0,
+    "tags": [
+      "promoted",
+      "discovery"
+    ],
+    "promoted": true,
+    "created_at": "2026-03-14T21:41:08.961184"
+  },
+  {
+    "content_hash": "07fdb5f1",
+    "content": "《当AI小说让主编流泪时：藏在咖啡渍里的人类心跳》",
+    "context": "2026年AI写作的技术爆点",
+    "platform": "xiaohongshu",
+    "usage_count": 1,
+    "effectiveness": 1.0,
+    "tags": [
+      "promoted",
+      "discovery"
+    ],
+    "promoted": true,
+    "created_at": "2026-03-14T21:41:09.340711"
+  },
+  {
+    "content_hash": "56bbcf2c",
+    "content": "凌晨三点的眼泪：当AI的诗句叩开我们锁死的心门",
+    "context": "2026年AI写作的技术爆点",
+    "platform": "wechat",
+    "usage_count": 1,
+    "effectiveness": 1.0,
+    "tags": [
+      "promoted",
+      "discovery"
+    ],
+    "promoted": true,
+    "created_at": "2026-03-14T21:41:09.976127"
+  },
+  {
+    "content_hash": "44c1c364",
+    "content": "[[V-SCENE: 一位密码学家凝视着屏幕上闪烁的量子比特模拟器，背后投影着正在瓦解的RSA密钥结构]]",
+    "context": "Quantum Computing and its impact on modern cryptography",
+    "platform": "zhihu",
+    "usage_count": 1,
+    "effectiveness": 1.0,
+    "tags": [
+      "promoted",
+      "discovery"
+    ],
+    "promoted": true,
+    "created_at": "2026-03-14T21:41:10.357490"
+  },
+  {
+    "content_hash": "6c5561ee",
+    "content": "《当代码审查变成深夜技术对谈：一位开发者与AI的相爱相杀》",
+    "context": "The Future of AI Agentic Coding with DeepSeek-V3",
+    "platform": "wechat",
+    "usage_count": 1,
+    "effectiveness": 1.0,
+    "tags": [
+      "promoted",
+      "discovery"
+    ],
+    "promoted": true,
+    "created_at": "2026-03-14T21:41:10.758034"
+  }
+]

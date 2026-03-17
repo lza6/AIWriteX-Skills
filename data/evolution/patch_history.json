@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-03-14T10:57:40.066855",
+    "target": "stages.review.max_iterations",
+    "old_value": 3,
+    "new_value": 5,
+    "reason": "Simulated: Low quality scores in recent history",
+    "status": "applied"
+  },
+  {
+    "timestamp": "2026-03-14T10:58:15.023978",
+    "target": "stages.review.max_iterations",
+    "old_value": 3,
+    "new_value": 5,
+    "reason": "Simulated: Low quality scores in recent history",
+    "status": "applied"
+  },
+  {
+    "timestamp": "2026-03-14T10:58:29.148800",
+    "target": "stages.review.max_iterations",
+    "old_value": 3,
+    "new_value": 5,
+    "reason": "Simulated: Low quality scores in recent history",
+    "status": "applied"
+  }
+]

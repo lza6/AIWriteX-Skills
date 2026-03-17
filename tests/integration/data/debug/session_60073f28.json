@@ -1,0 +1,17 @@
+{
+  "id": "60073f28",
+  "start_time": "2026-03-15T21:39:55.292399",
+  "end_time": "2026-03-15T21:39:55.292399",
+  "issue": "测试问题",
+  "steps": [
+    {
+      "timestamp": "2026-03-15T21:39:55.292399",
+      "name": "测试步骤",
+      "result": "成功",
+      "details": {}
+    }
+  ],
+  "findings": [],
+  "solution": "已解决",
+  "status": "resolved"
+}

@@ -1,0 +1,19 @@
+{
+  "platform": "wechat",
+  "min_length": 800,
+  "max_length": 3000,
+  "style": "professional",
+  "common_topics": [
+    "2026年AI写作的技术爆点",
+    "Quantum Computing and its impact on modern cryptography",
+    "The Future of AI Agentic Coding with DeepSeek-V3",
+    "Test Topic",
+    "AI如何改变未来的内容创作",
+    "测试主题",
+    "未来十年的AI趋势",
+    "测试AI写作",
+    "AI发展趋势",
+    "AI大模型发展"
+  ],
+  "updated_at": "2026-03-17T13:37:58.045322"
+}

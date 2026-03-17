@@ -1,0 +1,79 @@
+{
+  "opening_article_0": {
+    "id": "opening_article_0",
+    "name": "opening_improvement_pattern",
+    "description": "基于3次反思总结的opening改进模式",
+    "pattern": "使用更强的钩子开头; 使用故事钩子开头; 使用故事钩子开头",
+    "application_context": "适用于article类型的opening问题",
+    "success_rate": 0.0,
+    "usage_count": 0,
+    "created_at": "2026-03-14T00:18:37.173218",
+    "parent_genes": []
+  },
+  "opening_article_1": {
+    "id": "opening_article_1",
+    "name": "opening_improvement_pattern",
+    "description": "基于4次反思总结的opening改进模式",
+    "pattern": "使用故事钩子开头; 使用故事钩子开头; 使用故事钩子开头",
+    "application_context": "适用于article类型的opening问题",
+    "success_rate": 0.0,
+    "usage_count": 0,
+    "created_at": "2026-03-14T00:25:39.654792",
+    "parent_genes": []
+  },
+  "opening_article_2": {
+    "id": "opening_article_2",
+    "name": "opening_improvement_pattern",
+    "description": "基于5次反思总结的opening改进模式",
+    "pattern": "使用故事钩子开头; 使用故事钩子开头; 使用故事钩子开头",
+    "application_context": "适用于article类型的opening问题",
+    "success_rate": 0.0,
+    "usage_count": 0,
+    "created_at": "2026-03-14T00:29:09.772155",
+    "parent_genes": []
+  },
+  "opening_article_3": {
+    "id": "opening_article_3",
+    "name": "opening_improvement_pattern",
+    "description": "基于6次反思总结的opening改进模式",
+    "pattern": "使用故事钩子开头; 使用故事钩子开头; 使用故事钩子开头",
+    "application_context": "适用于article类型的opening问题",
+    "success_rate": 0.0,
+    "usage_count": 0,
+    "created_at": "2026-03-14T00:35:07.621900",
+    "parent_genes": []
+  },
+  "opening_article_4": {
+    "id": "opening_article_4",
+    "name": "opening_improvement_pattern",
+    "description": "基于7次反思总结的opening改进模式",
+    "pattern": "使用故事钩子开头; 使用故事钩子开头; 使用故事钩子开头",
+    "application_context": "适用于article类型的opening问题",
+    "success_rate": 0.0,
+    "usage_count": 0,
+    "created_at": "2026-03-14T00:38:11.088560",
+    "parent_genes": []
+  },
+  "opening_article_5": {
+    "id": "opening_article_5",
+    "name": "opening_improvement_pattern",
+    "description": "基于8次反思总结的opening改进模式",
+    "pattern": "使用故事钩子开头; 使用故事钩子开头; 使用故事钩子开头",
+    "application_context": "适用于article类型的opening问题",
+    "success_rate": 0.0,
+    "usage_count": 0,
+    "created_at": "2026-03-14T00:41:33.798999",
+    "parent_genes": []
+  },
+  "opening_article_6": {
+    "id": "opening_article_6",
+    "name": "opening_improvement_pattern",
+    "description": "基于9次反思总结的opening改进模式",
+    "pattern": "使用故事钩子开头; 使用故事钩子开头; 使用故事钩子开头",
+    "application_context": "适用于article类型的opening问题",
+    "success_rate": 0.0,
+    "usage_count": 0,
+    "created_at": "2026-03-14T00:42:26.030102",
+    "parent_genes": []
+  }
+}

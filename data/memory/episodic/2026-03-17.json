@@ -1,0 +1,57 @@
+[
+  {
+    "topic": "测试AI写作",
+    "platform": "wechat",
+    "word_count": 20,
+    "quality_score": 60.4,
+    "created_at": "2026-03-17T11:42:07.734799",
+    "file_path": "output\\20260317_114207_等待OpenClaw AI响应.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 59.8,
+      "Organization": 71.2,
+      "Reliability": 60.7,
+      "Engagement": 50.0
+    }
+  },
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-17T12:39:42.525610",
+    "file_path": null,
+    "tags": [],
+    "quality_details": {}
+  },
+  {
+    "topic": "AI发展趋势",
+    "platform": "wechat",
+    "word_count": 20,
+    "quality_score": 60.4,
+    "created_at": "2026-03-17T13:01:57.617438",
+    "file_path": "output\\20260317_130157_当AI开始思考OpenClaw为何延迟响应.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 59.8,
+      "Organization": 71.2,
+      "Reliability": 60.7,
+      "Engagement": 50.0
+    }
+  },
+  {
+    "topic": "AI大模型发展",
+    "platform": "wechat",
+    "word_count": 1494,
+    "quality_score": 82.4,
+    "created_at": "2026-03-17T13:37:58.043324",
+    "file_path": "output\\20260317_133758_同样是写方案有人40分钟搞定你却熬到凌晨3点.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 76.5,
+      "Organization": 92.3,
+      "Reliability": 60.7,
+      "Engagement": 100.0
+    }
+  }
+]

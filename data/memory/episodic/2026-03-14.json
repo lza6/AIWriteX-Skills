@@ -1,0 +1,190 @@
+[
+  {
+    "topic": "Integration Test Topic",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-14T10:37:50.838652",
+    "file_path": null,
+    "tags": []
+  },
+  {
+    "topic": "Success Story",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-14T10:47:09.290980",
+    "file_path": null,
+    "tags": [
+      "curiosity",
+      "published"
+    ]
+  },
+  {
+    "topic": "Success Story",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-14T10:48:08.593000",
+    "file_path": null,
+    "tags": [
+      "curiosity",
+      "published"
+    ]
+  },
+  {
+    "topic": "Success Story",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-14T10:48:28.633320",
+    "file_path": null,
+    "tags": [
+      "curiosity",
+      "published"
+    ]
+  },
+  {
+    "topic": "2026年AI写作的技术爆点",
+    "platform": "wechat",
+    "word_count": 1661,
+    "quality_score": 88.2,
+    "created_at": "2026-03-14T11:19:01.859049",
+    "file_path": "output\\20260314_111901_凌晨三点你为谁流泪AI正在批量生产心碎.html",
+    "tags": []
+  },
+  {
+    "topic": "2026年AI写作的技术爆点",
+    "platform": "wechat",
+    "word_count": 1642,
+    "quality_score": 88.2,
+    "created_at": "2026-03-14T11:23:23.674149",
+    "file_path": "output\\20260314_112323_凌晨3点AI看穿了你删掉37次的真心话.html",
+    "tags": []
+  },
+  {
+    "topic": "2026年AI写作的技术爆点",
+    "platform": "wechat",
+    "word_count": 1196,
+    "quality_score": 88.2,
+    "created_at": "2026-03-14T11:28:22.864876",
+    "file_path": "output\\20260314_112822_AI写的情书让我深夜痛哭3秒生成的心碎文字.html",
+    "tags": []
+  },
+  {
+    "topic": "2026年AI写作的技术爆点",
+    "platform": "wechat",
+    "word_count": 1991,
+    "quality_score": 90.2,
+    "created_at": "2026-03-14T11:32:44.007696",
+    "file_path": "output\\20260314_113244_AI竟写出我从未说出口的童年创伤它怎么知道的.html",
+    "tags": []
+  },
+  {
+    "topic": "2026年AI写作的技术爆点",
+    "platform": "wechat",
+    "word_count": 1128,
+    "quality_score": 89.8,
+    "created_at": "2026-03-14T11:37:06.640514",
+    "file_path": "output\\20260314_113706_当AI学会呼吸人类作家与机器的灵魂共振.html",
+    "tags": []
+  },
+  {
+    "topic": "2026年AI写作的技术爆点",
+    "platform": "xiaohongshu",
+    "word_count": 1139,
+    "quality_score": 88.8,
+    "created_at": "2026-03-14T11:40:39.567743",
+    "file_path": "output\\20260314_114039_当AI写出让我心碎的小说人类还剩下什么.html",
+    "tags": []
+  },
+  {
+    "topic": "2026年AI写作的技术爆点",
+    "platform": "wechat",
+    "word_count": 993,
+    "quality_score": 86.0,
+    "created_at": "2026-03-14T11:44:44.975435",
+    "file_path": "output\\20260314_114444_AI深夜写诗300万人爆哭代码比前任更懂你心碎.html",
+    "tags": []
+  },
+  {
+    "topic": "Quantum Computing and its impact on modern cryptography",
+    "platform": "zhihu",
+    "word_count": 1210,
+    "quality_score": 83.0,
+    "created_at": "2026-03-14T14:00:15.778082",
+    "file_path": "output\\20260314_140015_当量子计算机盯上你的存款这场加密战争谁能赢.html",
+    "tags": [],
+    "quality_details": {
+      "structure": 85.0,
+      "content": 85.0,
+      "readability": 75.0,
+      "platform_fit": 75.0,
+      "seo": 100
+    }
+  },
+  {
+    "topic": "Quantum Computing and its impact on modern cryptography",
+    "platform": "zhihu",
+    "word_count": 1475,
+    "quality_score": 87.5,
+    "created_at": "2026-03-14T14:10:57.856249",
+    "file_path": "output\\20260314_141057_量子计算机4毫秒破解银行加密你的隐私还安全吗.html",
+    "tags": [],
+    "quality_details": {
+      "structure": 85.0,
+      "content": 90.0,
+      "readability": 90.0,
+      "platform_fit": 75.0,
+      "seo": 100
+    }
+  },
+  {
+    "topic": "The Future of AI Agentic Coding with DeepSeek-V3",
+    "platform": "wechat",
+    "word_count": 1328,
+    "quality_score": 89.2,
+    "created_at": "2026-03-14T17:25:31.374919",
+    "file_path": "output\\20260314_172531_1 AI开始叛逆了程序员深夜被代码审查怼到怀疑人生.html",
+    "tags": [],
+    "quality_details": {
+      "structure": 85.0,
+      "content": 90.0,
+      "readability": 80.0,
+      "platform_fit": 100.0,
+      "seo": 100
+    }
+  },
+  {
+    "topic": "Test Topic",
+    "platform": "wechat",
+    "word_count": 19,
+    "quality_score": 83.8,
+    "created_at": "2026-03-14T18:14:56.396619",
+    "file_path": "output\\20260314_181456_等待OpenClaw AI响应.html",
+    "tags": [],
+    "quality_details": {
+      "structure": 90.0,
+      "content": 65.0,
+      "readability": 95.0,
+      "platform_fit": 85.0,
+      "seo": 100
+    }
+  },
+  {
+    "topic": "Test Topic",
+    "platform": "wechat",
+    "word_count": 19,
+    "quality_score": 83.8,
+    "created_at": "2026-03-14T18:24:35.054815",
+    "file_path": "output\\20260314_182435_等待OpenClaw AI响应.html",
+    "tags": [],
+    "quality_details": {
+      "structure": 90.0,
+      "content": 65.0,
+      "readability": 95.0,
+      "platform_fit": 85.0,
+      "seo": 100
+    }
+  }
+]

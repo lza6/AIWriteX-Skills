@@ -1,0 +1,13 @@
+{
+  "name": "WeChat",
+  "type": "platform",
+  "first_seen": "2026-03-14T21:41:06.145069",
+  "last_updated": "2026-03-14T21:41:06.145069",
+  "mentions": 1,
+  "attributes": {
+    "api_version": "v2"
+  },
+  "related_lessons": [
+    "f7386a664a26"
+  ]
+}

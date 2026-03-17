@@ -1,0 +1,17 @@
+{
+  "id": "f2582e51",
+  "start_time": "2026-03-15T21:42:34.384589",
+  "end_time": "2026-03-15T21:42:34.384589",
+  "issue": "测试问题",
+  "steps": [
+    {
+      "timestamp": "2026-03-15T21:42:34.384589",
+      "name": "测试步骤",
+      "result": "成功",
+      "details": {}
+    }
+  ],
+  "findings": [],
+  "solution": "已解决",
+  "status": "resolved"
+}

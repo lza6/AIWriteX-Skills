@@ -1,0 +1,14 @@
+{
+  "id": "f7386a664a26",
+  "action": "Generating title with 100 characters",
+  "outcome": "Failure/Truncation",
+  "insight": "Titles must be under 64 characters for WeChat API",
+  "category": "api",
+  "importance": 0.9,
+  "timestamp": "2026-03-14T21:41:06.131219",
+  "context": {},
+  "tags": [
+    "wechat",
+    "formatting"
+  ]
+}

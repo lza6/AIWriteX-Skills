@@ -1,0 +1,130 @@
+{
+  "ownerId": "lza6",
+  "slug": "aiwritex",
+  "version": "33.0.0",
+  "publishedAt": 1710681600000,
+  "name": "aiwritex",
+  "description": "智能内容创作平台 - 7阶段认知工作流，从热点发现到文章发布全流程自动化。零配置开箱即用，完美适配 OpenClaw。",
+  "author": "lza6",
+  "license": "MIT",
+  "homepage": "https://github.com/iniwap/AIWriteX",
+  "repository": "https://github.com/iniwap/AIWriteX",
+  "keywords": [
+    "content-creation",
+    "writing",
+    "article-generator",
+    "hot-trends",
+    "wechat",
+    "xiaohongshu",
+    "zhihu",
+    "social-media",
+    "openclaw-skill",
+    "seo-optimization",
+    "quality-audit",
+    "glassmorphism"
+  ],
+  "categories": [
+    "content-creation",
+    "productivity",
+    "automation"
+  ],
+  "icon": "✍️",
+  "openclaw": {
+    "minVersion": "1.0.0",
+    "entry": "scripts/aiwritex.sh",
+    "heartbeat": true,
+    "taskQueue": true,
+    "memory": true,
+    "always": false,
+    "trigger": {
+      "keywords": [
+        "写一篇",
+        "帮我写",
+        "生成文章",
+        "创作",
+        "热点",
+        "热搜",
+        "热门",
+        "公众号",
+        "小红书",
+        "知乎",
+        "去AI化",
+        "优化质量",
+        "审计",
+        "发布到",
+        "AIWriteX",
+        "内容创作"
+      ],
+      "patterns": [
+        ".*写.*文章.*",
+        ".*生成.*内容.*",
+        ".*热点.*",
+        ".*热搜.*"
+      ]
+    },
+    "requires": {
+      "bins": ["python3"],
+      "env": ["AIWRITE_API_KEY"]
+    },
+    "optional": {
+      "env": [
+        "AIWRITE_API_URL",
+        "AIWRITE_MODEL",
+        "WECHAT_APPID",
+        "WECHAT_SECRET",
+        "IMG_API_KEY"
+      ]
+    },
+    "primaryEnv": "AIWRITE_API_KEY",
+    "compatibility": {
+      "min_openclaw_version": "1.0.0",
+      "tested_openclaw_versions": ["1.0.0", "1.5.0", "1.6.0"]
+    },
+    "execution": {
+      "main": "python3 src/main.py",
+      "commands": {
+        "generate": "bash scripts/aiwritex.sh generate",
+        "trend": "bash scripts/aiwritex.sh trend",
+        "html": "bash scripts/aiwritex.sh html",
+        "humanize": "bash scripts/aiwritex.sh humanize",
+        "audit": "bash scripts/aiwritex.sh audit",
+        "heartbeat": "bash scripts/heartbeat.sh",
+        "task": "bash scripts/aiwritex.sh task",
+        "config": "bash scripts/aiwritex.sh config"
+      }
+    },
+    "suggested": {
+      "heartbeat": {
+        "every": "60m",
+        "activeHours": {
+          "start": "06:00",
+          "end": "23:00"
+        }
+      }
+    },
+    "features": [
+      "7-stage-workflow",
+      "multi-platform-support",
+      "hot-trends-crawler",
+      "quality-audit",
+      "glassmorphism-dashboard",
+      "humanize-content",
+      "tiered-memory",
+      "task-queue",
+      "config-wizard"
+    ]
+  },
+  "platforms": ["win32", "darwin", "linux"],
+  "install": {
+    "command": "pip install -r requirements.txt",
+    "postInstall": "bash scripts/config-wizard.sh"
+  },
+  "runtime": {
+    "python": ">=3.10",
+    "dependencies": [
+      "requests",
+      "pyyaml",
+      "openai"
+    ]
+  }
+}

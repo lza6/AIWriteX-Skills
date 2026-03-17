@@ -1,0 +1,58 @@
+# AIWriteX 配置示例
+# 复制此文件为 config.yaml 并填写你的配置
+
+# AI 配置
+ai:
+  api_key: ""           # API密钥 (如: sk-xxx)
+  api_url: ""           # API地址 (如: https://api.deepseek.com/v1)
+  model: ""             # 模型名称 (如: deepseek-chat)
+  timeout: 120          # 超时时间（秒）
+
+# 内容配置
+content:
+  default_platform: wechat    # 默认平台: wechat, xiaohongshu, zhihu, douyin, toutiao, baijiahao
+  min_length: 800             # 最小字数
+  max_length: 3000            # 最大字数
+  default_style: professional # 默认风格: professional, casual, academic, story
+
+# 输出配置
+output:
+  dir: "./output"             # 输出目录
+  auto_save: true             # 自动保存
+  generate_index: true        # 生成索引文件
+
+# 微信发布配置（可选）
+wechat:
+  appid: ""                   # 微信公众号 AppID
+  secret: ""                  # 微信公众号 Secret
+  auto_publish: false         # 自动发布（默认保存为草稿）
+
+# 图片生成配置（可选）
+image:
+  provider: ""                # 图片服务: dashscope, openai, stability
+  api_key: ""                 # 图片 API 密钥
+  default_size: "1024x1024"   # 默认图片尺寸
+
+# 热点爬虫配置
+scraper:
+  default_limit: 20           # 默认获取数量
+  sources:                    # 启用的数据源
+    - weibo
+    - zhihu
+    - douyin
+    - toutiao
+  cache_ttl: 1800             # 缓存时间（秒）
+
+# OpenClaw 集成配置
+openclaw:
+  heartbeat_enabled: true     # 启用心跳
+  heartbeat_interval: 60      # 心跳间隔（分钟）
+  task_queue_enabled: true    # 启用任务队列
+  memory_enabled: true        # 启用记忆系统
+
+# 日志配置
+logging:
+  level: INFO                 # 日志级别: DEBUG, INFO, WARNING, ERROR
+  file: "./logs/aiwritex.log" # 日志文件
+  max_size: 10485760          # 最大日志大小（字节）
+  backup_count: 5             # 备份数量

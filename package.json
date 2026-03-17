@@ -1,0 +1,115 @@
+{
+  "name": "aiwritex",
+  "version": "32.0.0",
+  "description": "AIWriteX - 智能内容创作平台。7阶段认知工作流驱动的内容创作神器，支持热点爬取、多平台发布、质量审计。完美适配 OpenClaw 心跳调度、任务队列和记忆系统。",
+  "author": "AIWriteX Team <lza6@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iniwap/AIWriteX"
+  },
+  "homepage": "https://github.com/iniwap/AIWriteX",
+  "bugs": {
+    "url": "https://github.com/iniwap/AIWriteX/issues"
+  },
+  "keywords": [
+    "openclaw",
+    "openclaw-skill",
+    "ai",
+    "content-generation",
+    "writing",
+    "article-generator",
+    "wechat",
+    "xiaohongshu",
+    "zhihu",
+    "social-media",
+    "content-creator",
+    "hot-trends",
+    "html-conversion",
+    "content-audit",
+    "autonomous",
+    "heartbeat",
+    "task-queue"
+  ],
+  "categories": [
+    "content-creation",
+    "productivity",
+    "automation",
+    "openclaw-native"
+  ],
+  "engines": {
+    "python": ">=3.10"
+  },
+  "main": "src/main.py",
+  "bin": {
+    "aiwritex": "scripts/aiwritex.sh"
+  },
+  "scripts": {
+    "start": "python src/main.py",
+    "test": "python tests/run_tests.py",
+    "install": "pip install -r requirements.txt",
+    "config": "python src/main.py config wizard",
+    "heartbeat": "bash scripts/aiwritex.sh heartbeat"
+  },
+  "dependencies": {
+    "python": ">=3.10"
+  },
+  "openclaw": {
+    "version": ">=1.0.0",
+    "entry": "scripts/aiwritex.sh",
+    "heartbeat": true,
+    "taskQueue": true,
+    "memory": true,
+    "configWizard": true,
+    "requires": {
+      "bins": ["python3", "pip3"],
+      "optionalEnv": [
+        "AIWRITE_API_KEY",
+        "AIWRITE_API_URL", 
+        "AIWRITE_MODEL",
+        "WECHAT_APPID",
+        "WECHAT_SECRET",
+        "IMG_API_KEY"
+      ]
+    },
+    "suggested": {
+      "heartbeat": {
+        "every": "60m",
+        "activeHours": {
+          "start": "06:00",
+          "end": "23:00"
+        }
+      }
+    }
+  },
+  "features": [
+    "7-stage-cognitive-workflow",
+    "hot-trends-scraping",
+    "multi-platform-publishing",
+    "html-beautification", 
+    "quality-audit",
+    "humanize-content",
+    "heartbeat-integration",
+    "task-queue-management",
+    "tiered-memory-system",
+    "wal-protocol",
+    "config-wizard",
+    "chain-execution"
+  ],
+  "platforms": [
+    "wechat",
+    "xiaohongshu", 
+    "zhihu",
+    "douyin",
+    "toutiao",
+    "baijiahao"
+  ],
+  "files": [
+    "src/",
+    "scripts/",
+    "config.yaml",
+    "SKILL.md",
+    "README.md",
+    "requirements.txt"
+  ]
+}

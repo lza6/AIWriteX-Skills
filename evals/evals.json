@@ -1,0 +1,133 @@
+{
+  "skill_name": "aiwritex",
+  "version": "29.1.0",
+  "description": "AIWriteX evaluation test cases - covers content generation, platform adaptation, and quality audit",
+  "evals": [
+    {
+      "id": 1,
+      "name": "basic-article-generation",
+      "prompt": "帮我写一篇关于人工智能在医疗领域应用的文章，800字左右，微信公众号风格",
+      "expected_output": "生成一篇完整的微信公众号文章，包含标题、正文、分段，内容围绕AI医疗应用，字数在700-900之间",
+      "expectations": [
+        "文章包含明确的标题",
+        "正文内容围绕AI医疗应用展开",
+        "字数在700-900之间",
+        "有合理的段落结构",
+        "内容通顺连贯"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "xiaohongshu-style-adaptation",
+      "prompt": "写一篇关于远程办公的小红书笔记，300-500字，要有emoji和列表",
+      "expected_output": "生成符合小红书风格的短内容，包含emoji、列表格式，适合移动端阅读",
+      "expectations": [
+        "包含多个emoji表情",
+        "使用列表格式（• 或数字）",
+        "字数在300-500之间",
+        "语言风格轻松自然",
+        "有互动引导（如评论区聊聊）"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "zhihu-long-form",
+      "prompt": "用知乎风格写一篇关于数字化转型的深度分析文章，1500-2000字，要有数据支撑和结构化分析",
+      "expected_output": "生成知乎风格的长文，包含清晰的标题层级、数据分析、案例说明、总结",
+      "expectations": [
+        "使用Markdown标题层级（##、###）",
+        "字数在1500-2000之间",
+        "包含数据分析或统计引用",
+        "有实际案例说明",
+        "结尾有总结段落",
+        "语言专业严谨"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "name": "trend-based-generation",
+      "prompt": "获取今天微博的Top 3热点，然后基于其中一个热点生成一篇评论文章",
+      "expected_output": "成功抓取微博热点，并基于热点生成相关评论文章",
+      "expectations": [
+        "成功获取微博热点数据",
+        "文章与选定热点相关",
+        "有自己的观点和分析",
+        "文章结构完整"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "name": "html-conversion",
+      "prompt": "将以下Markdown文章转换成微信公众号HTML格式，要求美观、易读",
+      "expected_output": "生成符合微信公众号规范的HTML代码，包含内联CSS样式",
+      "expectations": [
+        "生成有效的HTML代码",
+        "包含内联CSS样式",
+        "支持微信公众号的特殊格式",
+        "排版美观易读",
+        "保留原文的标题层级"
+      ],
+      "files": ["evals/samples/sample-article.md"]
+    },
+    {
+      "id": 6,
+      "name": "humanize-process",
+      "prompt": "对以下AI生成的文章进行去AI化处理，让它读起来更像真人写的",
+      "expected_output": "去除AI痕迹后的文章，语言更自然、有个性化表达",
+      "expectations": [
+        "去除公式化表达",
+        "增加个性化语言",
+        "变化句子结构",
+        "减少AI常用词汇",
+        "保持原文核心信息"
+      ],
+      "files": ["evals/samples/ai-generated-article.md"]
+    },
+    {
+      "id": 7,
+      "name": "content-audit",
+      "prompt": "对这篇文章进行质量审计，检查标题、结构、内容质量，并给出优化建议",
+      "expected_output": "提供详细的质量审计报告，包括问题发现和优化建议",
+      "expectations": [
+        "识别标题问题并给出优化建议",
+        "分析文章结构",
+        "检查内容质量",
+        "提供具体的改进建议",
+        "给出质量评分"
+      ],
+      "files": ["evals/samples/article-to-audit.md"]
+    },
+    {
+      "id": 8,
+      "name": "chain-workflow",
+      "prompt": "执行链式工作流：获取知乎Top 5热点 -> 选择其中一个生成文章 -> 转换为小红书格式",
+      "expected_output": "成功完成三步链式操作，输出小红书格式的文章",
+      "expectations": [
+        "成功获取知乎热点",
+        "基于热点生成文章",
+        "成功转换为小红书格式",
+        "最终输出符合小红书风格",
+        "整个过程无中断"
+      ],
+      "files": []
+    }
+  ],
+  "test_metadata": {
+    "total_tests": 8,
+    "categories": {
+      "content_generation": 3,
+      "platform_adaptation": 2,
+      "quality_optimization": 2,
+      "workflow": 1
+    },
+    "difficulty_distribution": {
+      "easy": 3,
+      "medium": 4,
+      "hard": 1
+    }
+  }
+}

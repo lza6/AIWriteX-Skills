@@ -1,0 +1,17 @@
+{
+  "id": "b415621e",
+  "start_time": "2026-03-15T21:39:42.372982",
+  "end_time": "2026-03-15T21:39:42.372982",
+  "issue": "测试问题",
+  "steps": [
+    {
+      "timestamp": "2026-03-15T21:39:42.372982",
+      "name": "测试步骤",
+      "result": "成功",
+      "details": {}
+    }
+  ],
+  "findings": [],
+  "solution": "已解决",
+  "status": "resolved"
+}

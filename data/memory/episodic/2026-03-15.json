@@ -1,0 +1,351 @@
+[
+  {
+    "topic": "AI如何改变未来的内容创作",
+    "platform": "wechat",
+    "word_count": 20,
+    "quality_score": 73.7,
+    "created_at": "2026-03-15T13:32:35.765957",
+    "file_path": "output\\20260315_133235_等待OpenClaw AI响应.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 68.5,
+      "Organization": 50.0,
+      "Reliability": 100.0,
+      "Engagement": 50.0,
+      "EEAT": 100.0
+    }
+  },
+  {
+    "topic": "AI如何改变未来的内容创作",
+    "platform": "wechat",
+    "word_count": 1743,
+    "quality_score": 83.7,
+    "created_at": "2026-03-15T13:49:19.110432",
+    "file_path": "output\\20260315_134919_凌晨3点我删掉了AI写的小说当文字失去体温.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 68.5,
+      "Organization": 100.0,
+      "Reliability": 100.0,
+      "Engagement": 50.0,
+      "EEAT": 100.0
+    }
+  },
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 20,
+    "quality_score": 73.7,
+    "created_at": "2026-03-15T14:03:10.594808",
+    "file_path": "output\\20260315_140310_等待OpenClaw AI响应.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 68.5,
+      "Organization": 50.0,
+      "Reliability": 100.0,
+      "Engagement": 50.0,
+      "EEAT": 100.0
+    }
+  },
+  {
+    "topic": "AI如何改变未来的内容创作",
+    "platform": "wechat",
+    "word_count": 2196,
+    "quality_score": 83.7,
+    "created_at": "2026-03-15T14:06:56.737824",
+    "file_path": "output\\20260315_140656_凌晨3点AI写的情书让我痛哭.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 68.5,
+      "Organization": 100.0,
+      "Reliability": 100.0,
+      "Engagement": 50.0,
+      "EEAT": 100.0
+    }
+  },
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-15T21:38:19.923941",
+    "file_path": null,
+    "tags": [],
+    "quality_details": {}
+  },
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-15T21:39:02.828896",
+    "file_path": null,
+    "tags": [],
+    "quality_details": {}
+  },
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-15T21:39:55.277781",
+    "file_path": null,
+    "tags": [],
+    "quality_details": {}
+  },
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-15T21:40:55.941425",
+    "file_path": null,
+    "tags": [],
+    "quality_details": {}
+  },
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-15T21:41:28.593826",
+    "file_path": null,
+    "tags": [],
+    "quality_details": {}
+  },
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-15T21:42:34.365496",
+    "file_path": null,
+    "tags": [],
+    "quality_details": {}
+  },
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-15T21:44:17.827199",
+    "file_path": null,
+    "tags": [],
+    "quality_details": {}
+  },
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-15T21:44:32.081966",
+    "file_path": null,
+    "tags": [],
+    "quality_details": {}
+  },
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-15T21:45:00.796437",
+    "file_path": null,
+    "tags": [],
+    "quality_details": {}
+  },
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-15T21:45:34.411821",
+    "file_path": null,
+    "tags": [],
+    "quality_details": {}
+  },
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-15T21:46:38.098047",
+    "file_path": null,
+    "tags": [],
+    "quality_details": {}
+  },
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-15T21:47:07.652620",
+    "file_path": null,
+    "tags": [],
+    "quality_details": {}
+  },
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-15T21:49:17.004424",
+    "file_path": null,
+    "tags": [],
+    "quality_details": {}
+  },
+  {
+    "topic": "未来十年的AI趋势",
+    "platform": "wechat",
+    "word_count": 20,
+    "quality_score": 60.4,
+    "created_at": "2026-03-15T21:54:26.519370",
+    "file_path": "output\\20260315_215426_等待OpenClaw AI响应.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 59.8,
+      "Organization": 71.2,
+      "Reliability": 60.7,
+      "Engagement": 50.0
+    }
+  },
+  {
+    "topic": "未来十年的AI趋势",
+    "platform": "wechat",
+    "word_count": 20,
+    "quality_score": 60.4,
+    "created_at": "2026-03-15T21:58:17.625818",
+    "file_path": "output\\20260315_215817_AI未来十年这些趋势将颠覆你的生活.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 59.8,
+      "Organization": 71.2,
+      "Reliability": 60.7,
+      "Engagement": 50.0
+    }
+  },
+  {
+    "topic": "未来十年的AI趋势",
+    "platform": "wechat",
+    "word_count": 20,
+    "quality_score": 60.4,
+    "created_at": "2026-03-15T21:58:50.920004",
+    "file_path": "output\\20260315_215850_等待OpenClaw AI响应.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 59.8,
+      "Organization": 71.2,
+      "Reliability": 60.7,
+      "Engagement": 50.0
+    }
+  },
+  {
+    "topic": "未来十年的AI趋势",
+    "platform": "wechat",
+    "word_count": 20,
+    "quality_score": 60.4,
+    "created_at": "2026-03-15T22:08:55.330102",
+    "file_path": "output\\20260315_220855_等待OpenClaw AI响应.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 59.8,
+      "Organization": 71.2,
+      "Reliability": 60.7,
+      "Engagement": 50.0
+    }
+  },
+  {
+    "topic": "未来十年的AI趋势",
+    "platform": "wechat",
+    "word_count": 20,
+    "quality_score": 60.4,
+    "created_at": "2026-03-15T22:09:47.340191",
+    "file_path": "output\\20260315_220947_等待OpenClaw AI响应.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 59.8,
+      "Organization": 71.2,
+      "Reliability": 60.7,
+      "Engagement": 50.0
+    }
+  },
+  {
+    "topic": "未来十年的AI趋势",
+    "platform": "wechat",
+    "word_count": 20,
+    "quality_score": 60.4,
+    "created_at": "2026-03-15T22:11:24.671536",
+    "file_path": "output\\20260315_221124_AI将如何重塑未来十年这3大趋势不可不知.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 59.8,
+      "Organization": 71.2,
+      "Reliability": 60.7,
+      "Engagement": 50.0
+    }
+  },
+  {
+    "topic": "未来十年的AI趋势",
+    "platform": "wechat",
+    "word_count": 20,
+    "quality_score": 60.4,
+    "created_at": "2026-03-15T22:11:39.312932",
+    "file_path": "output\\20260315_221139_1 2030年AI觉醒人类文明将被算法重塑.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 59.8,
+      "Organization": 71.2,
+      "Reliability": 60.7,
+      "Engagement": 50.0
+    }
+  },
+  {
+    "topic": "未来十年的AI趋势",
+    "platform": "wechat",
+    "word_count": 20,
+    "quality_score": 60.4,
+    "created_at": "2026-03-15T22:11:44.820318",
+    "file_path": "output\\20260315_221144_AI开始做梦人类即将经历的5个认知颠覆.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 59.8,
+      "Organization": 71.2,
+      "Reliability": 60.7,
+      "Engagement": 50.0
+    }
+  },
+  {
+    "topic": "未来十年的AI趋势",
+    "platform": "wechat",
+    "word_count": 1814,
+    "quality_score": 69.0,
+    "created_at": "2026-03-15T22:34:39.898144",
+    "file_path": "output\\20260315_223439_当AI抢走你的工作人类还剩什么王牌.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 59.8,
+      "Organization": 92.3,
+      "Reliability": 73.8,
+      "Engagement": 50.0
+    }
+  },
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-15T22:36:43.650886",
+    "file_path": null,
+    "tags": [],
+    "quality_details": {}
+  },
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-15T23:10:01.231653",
+    "file_path": null,
+    "tags": [],
+    "quality_details": {}
+  }
+]
