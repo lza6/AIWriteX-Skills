@@ -1,0 +1,17 @@
+{
+  "id": "678a7ca7",
+  "start_time": "2026-03-15T21:45:00.812578",
+  "end_time": "2026-03-15T21:45:00.812578",
+  "issue": "测试问题",
+  "steps": [
+    {
+      "timestamp": "2026-03-15T21:45:00.812578",
+      "name": "测试步骤",
+      "result": "成功",
+      "details": {}
+    }
+  ],
+  "findings": [],
+  "solution": "已解决",
+  "status": "resolved"
+}

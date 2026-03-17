@@ -1,0 +1,57 @@
+{
+  "pillars": [
+    {
+      "name": "教育",
+      "weight": 0.3,
+      "description": "知识分享和教程"
+    },
+    {
+      "name": "幕后",
+      "weight": 0.15,
+      "description": "创作过程和幕后花絮"
+    },
+    {
+      "name": "客户故事",
+      "weight": 0.15,
+      "description": "用户案例和成功故事"
+    },
+    {
+      "name": "行业动态",
+      "weight": 0.15,
+      "description": "行业新闻和资讯"
+    },
+    {
+      "name": "趋势分析",
+      "weight": 0.15,
+      "description": "深度分析和趋势解读"
+    },
+    {
+      "name": "轻松娱乐",
+      "weight": 0.1,
+      "description": "轻松有趣的内容"
+    }
+  ],
+  "rotation_strategy": "weighted_random",
+  "platform_preferences": {
+    "wechat": [
+      "教育",
+      "趋势分析",
+      "客户故事"
+    ],
+    "xiaohongshu": [
+      "幕后",
+      "轻松娱乐",
+      "客户故事"
+    ],
+    "zhihu": [
+      "教育",
+      "趋势分析",
+      "行业动态"
+    ],
+    "douyin": [
+      "轻松娱乐",
+      "幕后",
+      "教育"
+    ]
+  }
+}

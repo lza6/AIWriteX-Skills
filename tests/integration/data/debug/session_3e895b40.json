@@ -1,0 +1,17 @@
+{
+  "id": "3e895b40",
+  "start_time": "2026-03-15T21:39:02.845126",
+  "end_time": "2026-03-15T21:39:02.845126",
+  "issue": "测试问题",
+  "steps": [
+    {
+      "timestamp": "2026-03-15T21:39:02.845126",
+      "name": "测试步骤",
+      "result": "成功",
+      "details": {}
+    }
+  ],
+  "findings": [],
+  "solution": "已解决",
+  "status": "resolved"
+}

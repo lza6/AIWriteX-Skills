@@ -1,0 +1,67 @@
+{
+  "total": 40,
+  "passed": 26,
+  "failed": 14,
+  "skipped": 2,
+  "errors": [
+    {
+      "test": "import core.memory_system",
+      "error": "cannot import name 'MemorySystem' from 'core.memory_system' (C:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex\\src\\core\\memory_system.py)"
+    },
+    {
+      "test": "api.connection",
+      "error": "[API_ERROR] Request failed: No connection adapters were found for '${AIWRITE_API_URL:-https://api.openai.com/v1}' - Details: {'status_code': None, 'response': None}"
+    },
+    {
+      "test": "workflow.init_stage",
+      "error": "Method not found"
+    },
+    {
+      "test": "workflow.plan_stage",
+      "error": "Method not found"
+    },
+    {
+      "test": "workflow.draft_stage",
+      "error": "Method not found"
+    },
+    {
+      "test": "workflow.review_stage",
+      "error": "Method not found"
+    },
+    {
+      "test": "workflow.visual_stage",
+      "error": "Method not found"
+    },
+    {
+      "test": "workflow.humanize_stage",
+      "error": "Method not found"
+    },
+    {
+      "test": "workflow.final_stage",
+      "error": "Method not found"
+    },
+    {
+      "test": "style.init",
+      "error": "StyleManager.__init__() missing 1 required positional argument: 'workspace_path'"
+    },
+    {
+      "test": "quality.check",
+      "error": "'QualityEngine' object has no attribute 'check_quality'"
+    },
+    {
+      "test": "humanize.init",
+      "error": "ReflectionSystem.__init__() missing 1 required positional argument: 'workspace_path'"
+    },
+    {
+      "test": "memory.import",
+      "error": "cannot import name 'MemorySystem' from 'core.memory_system' (C:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex\\src\\core\\memory_system.py)"
+    },
+    {
+      "test": "generate.content",
+      "error": "'SevenStageWorkflow' object has no attribute 'generate'"
+    }
+  ],
+  "start_time": "2026-03-15T22:47:35.424740",
+  "end_time": "2026-03-15T22:47:39.730888",
+  "pass_rate": 65.0
+}

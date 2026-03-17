@@ -1,0 +1,36 @@
+{
+  "test_time": "2026-03-17T12:07:13.101782",
+  "modules": {
+    "llm_client": {
+      "status": "success",
+      "content_length": 1491,
+      "model": "kilo-auto/free"
+    },
+    "title_generator": {
+      "status": "error",
+      "error": "cannot import name 'generate_titles' from 'tools.title_generator' (c:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex\\src\\tools\\title_generator.py)"
+    },
+    "html_packager": {
+      "status": "success",
+      "output_path": "c:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex\\test_output\\article_output.html",
+      "html_length": 4657
+    },
+    "memory_system": {
+      "status": "success",
+      "workspace": "c:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex"
+    },
+    "workflow": {
+      "status": "success",
+      "stages": [
+        "Logic Deep Dive",
+        "Creative Blueprint",
+        "Master Drafting",
+        "Reflexion & Polish",
+        "Visual Packaging",
+        "Audit & Optimize",
+        "Persistence"
+      ]
+    }
+  },
+  "outputs": []
+}

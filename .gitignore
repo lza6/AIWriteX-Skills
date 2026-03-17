@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# AIWriteX specific
+output/
+logs/
+data/user/
+data/memory/
+*.log
+*.db
+*.sqlite3
+
+# Configuration (keep examples)
+config.yaml
+config.json
+.env
+.env.local
+
+# Session state
+SESSION-STATE.md
+session_state.json
+
+# Task queue backup
+QUEUE.md.bak
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Temporary files
+tmp/
+temp/
+*.tmp

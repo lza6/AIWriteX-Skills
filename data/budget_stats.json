@@ -1,0 +1,18 @@
+{
+  "daily_usage": {
+    "2026-03-14": {
+      "prompt_tokens": 101000,
+      "completion_tokens": 101000,
+      "cost": 2.0004
+    }
+  },
+  "total_usage": {
+    "prompt_tokens": 202000,
+    "completion_tokens": 202000,
+    "cost": 4.0008
+  },
+  "limits": {
+    "daily_cost_usd": 0.01,
+    "daily_tokens": 1000000
+  }
+}

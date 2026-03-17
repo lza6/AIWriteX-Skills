@@ -1,0 +1,17 @@
+{
+  "id": "881949f9",
+  "start_time": "2026-03-15T21:47:07.667822",
+  "end_time": "2026-03-15T21:47:07.667822",
+  "issue": "测试问题",
+  "steps": [
+    {
+      "timestamp": "2026-03-15T21:47:07.667822",
+      "name": "测试步骤",
+      "result": "成功",
+      "details": {}
+    }
+  ],
+  "findings": [],
+  "solution": "已解决",
+  "status": "resolved"
+}

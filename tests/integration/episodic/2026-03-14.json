@@ -1,0 +1,20 @@
+[
+  {
+    "topic": "测试主题",
+    "platform": "wechat",
+    "word_count": 1000,
+    "quality_score": 0.0,
+    "created_at": "2026-03-14T10:05:33.887467",
+    "file_path": null,
+    "tags": []
+  },
+  {
+    "topic": "未命名",
+    "platform": "wechat",
+    "word_count": 4,
+    "quality_score": 0.0,
+    "created_at": "2026-03-14T10:05:33.888153",
+    "file_path": null,
+    "tags": []
+  }
+]

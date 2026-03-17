@@ -1,0 +1,96 @@
+{
+  "timestamp": "2026-03-15T21:41:27.526335",
+  "summary": {
+    "total": 20,
+    "passed": 6,
+    "failed": 14,
+    "pass_rate": "30.0%",
+    "errors": [
+      {
+        "test": "功能.记忆系统",
+        "error": "AttributeError: 'MemoryManager' object has no attribute 'get_stats'",
+        "duration": 0.388934850692749
+      },
+      {
+        "test": "功能.反思系统",
+        "error": "AttributeError: 'ReflectionSystem' object has no attribute 'retrieve_reflections'",
+        "duration": 0.0013954639434814453
+      },
+      {
+        "test": "功能.上下文压缩",
+        "error": "TypeError: string indices must be integers, not 'str'",
+        "duration": 0.0006089210510253906
+      },
+      {
+        "test": "功能.工作流",
+        "error": "ImportError: cannot import name 'Stage7Workflow' from 'core.workflow' (C:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex\\src\\core\\workflow.py)",
+        "duration": 0.23086261749267578
+      },
+      {
+        "test": "功能.内容记忆",
+        "error": "TypeError: ContentMemory.search_content() got an unexpected keyword argument 'limit'",
+        "duration": 0.004000186920166016
+      },
+      {
+        "test": "功能.学习引擎",
+        "error": "AttributeError: 'WindowsPath' object has no attribute 'wal_log'",
+        "duration": 0.017579317092895508
+      },
+      {
+        "test": "功能.质量检查",
+        "error": "ModuleNotFoundError: No module named 'core.quality_checker'",
+        "duration": 0.0
+      },
+      {
+        "test": "功能.安全扫描",
+        "error": "ImportError: cannot import name 'scan_content_security' from 'core.security_scanner' (C:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex\\src\\core\\security_scanner.py)",
+        "duration": 0.00998687744140625
+      },
+      {
+        "test": "功能.检查清单",
+        "error": "ModuleNotFoundError: No module named 'core.checklist'",
+        "duration": 0.0
+      },
+      {
+        "test": "功能.Cron调度",
+        "error": "ModuleNotFoundError: No module named 'core.cron_scheduler'",
+        "duration": 0.0
+      },
+      {
+        "test": "功能.配置系统",
+        "error": "AssertionError: ",
+        "duration": 0.0
+      },
+      {
+        "test": "功能.日志系统",
+        "error": "AttributeError: 'WindowsPath' object has no attribute 'upper'",
+        "duration": 0.0
+      },
+      {
+        "test": "API.LLM客户端",
+        "error": "APIError: [API_ERROR] Unexpected error: [API_ERROR] API request failed: 404 - 404 page not found\n - Details: {'status_code': 404, 'response': '404 page not found\\n'} - Details: {'status_code': None, 'response': None}",
+        "duration": 4.4980809688568115
+      },
+      {
+        "test": "性能.压缩性能",
+        "error": "TypeError: string indices must be integers, not 'str'",
+        "duration": 0.000997781753540039
+      }
+    ],
+    "warnings": []
+  },
+  "performance": {
+    "功能.增强反思": 0.0068666934967041016,
+    "功能.风格管理": 0.004668474197387695,
+    "功能.调试工具": 0.010211944580078125,
+    "功能.主动式工作流": 0.001962423324584961,
+    "性能.记忆系统性能": 0.7075901031494141,
+    "性能.内存泄漏": 0.8426103591918945
+  },
+  "memory": {
+    "initial_mb": 17.9375,
+    "final_mb": 59.421875,
+    "delta_mb": 41.484375
+  },
+  "duration_seconds": 6.735203504562378
+}

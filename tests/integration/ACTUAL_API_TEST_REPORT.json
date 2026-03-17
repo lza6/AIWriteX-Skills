@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-03-17T12:39:43.051329",
+  "summary": {
+    "total": 14,
+    "passed": 10,
+    "failed": 4,
+    "pass_rate": "71.4%"
+  },
+  "errors": [
+    {
+      "test": "reflection_system",
+      "error": "name 'os' is not defined"
+    },
+    {
+      "test": "checklist",
+      "error": "No module named 'core.checklist'"
+    },
+    {
+      "test": "cron_scheduler",
+      "error": "No module named 'core.cron_scheduler'"
+    },
+    {
+      "test": "llm_client",
+      "error": "[API_ERROR] Invalid API response format: 'choices' - Details: {'status_code': None, 'response': \"{'status': '434', 'msg': 'Invalid apiKey，get your apiKey: https://iflow.cn/', 'body': None}\"}"
+    }
+  ]
+}

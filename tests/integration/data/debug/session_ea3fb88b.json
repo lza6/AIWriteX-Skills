@@ -1,0 +1,17 @@
+{
+  "id": "ea3fb88b",
+  "start_time": "2026-03-15T21:41:21.471295",
+  "end_time": "2026-03-15T21:41:21.472295",
+  "issue": "测试问题",
+  "steps": [
+    {
+      "timestamp": "2026-03-15T21:41:21.471295",
+      "name": "测试步骤",
+      "result": "成功",
+      "details": {}
+    }
+  ],
+  "findings": [],
+  "solution": "已解决",
+  "status": "resolved"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d883a7cd",
+  "start_time": "2026-03-15T21:38:14.243035",
+  "end_time": "2026-03-15T21:38:14.243563",
+  "issue": "测试问题",
+  "steps": [
+    {
+      "timestamp": "2026-03-15T21:38:14.243035",
+      "name": "测试步骤",
+      "result": "成功",
+      "details": {}
+    }
+  ],
+  "findings": [],
+  "solution": "已解决",
+  "status": "resolved"
+}

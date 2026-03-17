@@ -1,0 +1,17 @@
+{
+  "id": "e3464fa4",
+  "start_time": "2026-03-14T00:38:11.307226",
+  "end_time": "2026-03-14T00:38:11.307226",
+  "issue": "测试问题",
+  "steps": [
+    {
+      "timestamp": "2026-03-14T00:38:11.307226",
+      "name": "测试步骤",
+      "result": "成功",
+      "details": {}
+    }
+  ],
+  "findings": [],
+  "solution": "已解决",
+  "status": "resolved"
+}

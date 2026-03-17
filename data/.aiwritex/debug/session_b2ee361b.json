@@ -1,0 +1,27 @@
+{
+  "id": "b2ee361b",
+  "start_time": "2026-03-13T23:59:37.245618",
+  "end_time": "2026-03-13T23:59:37.246619",
+  "issue": "API连接失败",
+  "steps": [
+    {
+      "timestamp": "2026-03-13T23:59:37.246619",
+      "name": "检查网络",
+      "result": "正常",
+      "details": {
+        "ping": "10ms"
+      }
+    },
+    {
+      "timestamp": "2026-03-13T23:59:37.246619",
+      "name": "测试API",
+      "result": "失败",
+      "details": {
+        "status": 401
+      }
+    }
+  ],
+  "findings": [],
+  "solution": "API密钥过期，已更新",
+  "status": "resolved"
+}

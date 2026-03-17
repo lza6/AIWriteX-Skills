@@ -1,0 +1,110 @@
+{
+  "name": "aiwritex",
+  "version": "33.0.0",
+  "description": "智能内容创作平台 - 7阶段认知工作流，从热点发现到文章发布全流程自动化",
+  "author": {
+    "name": "lza6",
+    "url": "https://github.com/lza6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iniwap/AIWriteX"
+  },
+  "license": "MIT",
+  "keywords": [
+    "content-creation",
+    "writing",
+    "article-generator",
+    "hot-trends",
+    "wechat",
+    "xiaohongshu",
+    "zhihu",
+    "social-media",
+    "openclaw-skill",
+    "seo-optimization"
+  ],
+  "categories": ["content-creation", "productivity", "automation"],
+  "compatibility": {
+    "openclaw": ">=1.0.0",
+    "platforms": ["win32", "darwin", "linux"],
+    "python": ">=3.8"
+  },
+  "requirements": {
+    "required": {
+      "bins": ["python3"],
+      "env": ["AIWRITE_API_KEY"]
+    },
+    "optional": {
+      "env": [
+        "AIWRITE_API_URL",
+        "AIWRITE_MODEL",
+        "WECHAT_APPID",
+        "WECHAT_SECRET"
+      ]
+    }
+  },
+  "features": {
+    "heartbeat": true,
+    "memory": true,
+    "taskQueue": true,
+    "always": false
+  },
+  "entry": {
+    "skill": "SKILL.md",
+    "heartbeat": "HEARTBEAT.md",
+    "main": "scripts/aiwritex.sh"
+  },
+  "install": {
+    "script": "install.sh",
+    "dependencies": "requirements.txt",
+    "postInstall": "bash scripts/config-wizard.sh"
+  },
+  "commands": {
+    "generate": {
+      "description": "生成文章",
+      "usage": "bash scripts/aiwritex.sh generate \"主题\" [--platform PLATFORM]"
+    },
+    "trend": {
+      "description": "获取热点",
+      "usage": "bash scripts/aiwritex.sh trend [--source SOURCE] [--limit N]"
+    },
+    "html": {
+      "description": "HTML转换",
+      "usage": "bash scripts/aiwritex.sh html FILE [--platform PLATFORM]"
+    },
+    "audit": {
+      "description": "质量审计",
+      "usage": "bash scripts/aiwritex.sh audit FILE"
+    },
+    "humanize": {
+      "description": "去AI化",
+      "usage": "bash scripts/aiwritex.sh humanize FILE"
+    },
+    "heartbeat": {
+      "description": "心跳检查",
+      "usage": "bash scripts/heartbeat.sh"
+    }
+  },
+  "platforms": {
+    "wechat": {
+      "name": "微信公众号",
+      "features": ["富文本", "图文混排", "引用样式"]
+    },
+    "xiaohongshu": {
+      "name": "小红书",
+      "features": ["短内容", "Emoji适配", "标签优化"]
+    },
+    "zhihu": {
+      "name": "知乎",
+      "features": ["专业长文", "Markdown", "引用规范"]
+    },
+    "douyin": {
+      "name": "抖音",
+      "features": ["短视频文案"]
+    },
+    "toutiao": {
+      "name": "头条",
+      "features": ["新闻资讯风格"]
+    }
+  }
+}
