@@ -4,7 +4,7 @@
 AIWriteX 批量创作任务队列系统
 支持批量生成、定时创作、任务调度
 
-灵感来源：agent-autonomy-kit + ping-me + cron-mastery
+灵感来源：agent-autonomy-kit + ping-me + cron-mastery + capability-evolver
 """
 
 import os
@@ -12,8 +12,8 @@ import json
 import time
 from datetime import datetime, timedelta
 from pathlib import Path
-from typing import Dict, List, Optional, Callable
-from dataclasses import dataclass, asdict
+from typing import Dict, List, Optional, Callable, Any
+from dataclasses import dataclass, asdict, field
 from enum import Enum
 from threading import Thread, Lock
 import uuid
@@ -30,6 +30,30 @@ class TaskStatus(Enum):
     COMPLETED = "completed"   # 已完成
     FAILED = "failed"         # 失败
     BLOCKED = "blocked"       # 被阻塞
+    PENDING_DEPENDENCY = "pending_dependency"  # 等待依赖
+
+
+class TaskPriority(Enum):
+    """任务优先级"""
+    LOW = 1
+    MEDIUM = 2
+    HIGH = 3
+    URGENT = 4
+    CRITICAL = 5
+
+
+@dataclass
+class RetryConfig:
+    """重试配置"""
+    max_retries: int = 3
+    initial_delay: int = 60  # 初始延迟（秒）
+    max_delay: int = 3600    # 最大延迟（秒）
+    backoff_factor: float = 2.0  # 退避因子
+    
+    def get_delay(self, attempt: int) -> int:
+        """计算重试延迟"""
+        delay = self.initial_delay * (self.backoff_factor ** attempt)
+        return min(delay, self.max_delay)
 
 
 @dataclass
@@ -47,11 +71,21 @@ class WritingTask:
     completed_at: Optional[str] = None
     output_path: Optional[str] = None
     error_message: Optional[str] = None
-    tags: List[str] = None
+    tags: List[str] = field(default_factory=list)
+    # [V34] 新增：增强字段
+    dependencies: List[str] = field(default_factory=list)  # 任务依赖ID列表
+    retry_config: Optional[Dict] = None  # 重试配置
+    progress: int = 0  # 进度 (0-100)
+    metadata: Dict[str, Any] = field(default_factory=dict)  # 扩展元数据
+    cron_schedule: Optional[str] = None  # Cron 表达式（定时任务）
     
     def __post_init__(self):
         if self.tags is None:
             self.tags = []
+        if self.dependencies is None:
+            self.dependencies = []
+        if self.metadata is None:
+            self.metadata = {}
     
     def get(self, key: str, default=None):
         """字典式访问 (兼容接口)"""
@@ -286,9 +320,165 @@ _task_queue = None
 # 别名，保持向后兼容
 TaskQueue = WritingTaskQueue
 
+
+class TaskScheduler:
+    """
+    [V34] 任务调度器 - 支持定时任务和依赖管理
+    灵感来源：cron-mastery + capability-evolver
+    """
+    
+    def __init__(self, task_queue: WritingTaskQueue):
+        self.task_queue = task_queue
+        self._scheduler_thread: Optional[Thread] = None
+        self._running = False
+        self._check_interval = 60  # 每60秒检查一次
+    
+    def start(self):
+        """启动调度器"""
+        if self._running:
+            return
+        self._running = True
+        self._scheduler_thread = Thread(target=self._run_scheduler, daemon=True)
+        self._scheduler_thread.start()
+        logger.info("🚀 任务调度器已启动")
+    
+    def stop(self):
+        """停止调度器"""
+        self._running = False
+        if self._scheduler_thread:
+            self._scheduler_thread.join(timeout=5)
+        logger.info("🛑 任务调度器已停止")
+    
+    def _run_scheduler(self):
+        """调度器主循环"""
+        while self._running:
+            try:
+                self._check_pending_tasks()
+                self._check_dependencies()
+                self._check_scheduled_tasks()
+            except Exception as e:
+                logger.error(f"❌ 调度器错误: {e}")
+            time.sleep(self._check_interval)
+    
+    def _check_pending_tasks(self):
+        """检查待执行任务"""
+        for task in self.task_queue.get_ready_tasks():
+            if task.status == TaskStatus.READY.value:
+                logger.info(f"📋 任务就绪: [{task.id}] {task.topic[:30]}...")
+    
+    def _check_dependencies(self):
+        """检查任务依赖 - 引用 capability-evolver 的依赖管理"""
+        for task in self.task_queue.tasks.values():
+            if task.status == TaskStatus.PENDING_DEPENDENCY.value:
+                if self._are_dependencies_met(task):
+                    task.status = TaskStatus.READY.value
+                    self.task_queue._save_tasks()
+                    logger.info(f"✅ 依赖已满足: [{task.id}] {task.topic[:30]}...")
+    
+    def _are_dependencies_met(self, task: WritingTask) -> bool:
+        """检查任务依赖是否全部满足"""
+        for dep_id in task.dependencies:
+            dep_task = self.task_queue.get_task(dep_id)
+            if dep_task is None or dep_task.status != TaskStatus.COMPLETED.value:
+                return False
+        return True
+    
+    def _check_scheduled_tasks(self):
+        """检查定时任务 - 参考 cron-mastery 的精确调度"""
+        now = datetime.now()
+        for task in self.task_queue.tasks.values():
+            if task.scheduled_at:
+                try:
+                    scheduled_time = datetime.fromisoformat(task.scheduled_at.replace('Z', '+00:00'))
+                    if now >= scheduled_time and task.status == TaskStatus.READY.value:
+                        logger.info(f"⏰ 定时任务触发: [{task.id}] {task.topic[:30]}...")
+                except Exception as e:
+                    logger.warning(f"⚠️ 解析定时任务失败 [{task.id}]: {e}")
+    
+    def add_task_with_dependencies(
+        self, 
+        topic: str, 
+        dependencies: List[str],
+        platform: str = "wechat",
+        min_length: int = 800, 
+        max_length: int = 3000,
+        priority: int = 3,
+        scheduled_at: Optional[str] = None,
+        tags: List[str] = None
+    ) -> str:
+        """
+        添加带依赖的任务
+        
+        依赖任务全部完成后，此任务才会变为 READY 状态
+        """
+        task_id = self.task_queue.add_task(
+            topic=topic,
+            platform=platform,
+            min_length=min_length,
+            max_length=max_length,
+            priority=priority,
+            scheduled_at=scheduled_at,
+            tags=tags
+        )
+        
+        # 更新依赖
+        task = self.task_queue.get_task(task_id)
+        if task:
+            task.dependencies = dependencies
+            # 检查依赖是否满足
+            if not self._are_dependencies_met(task):
+                task.status = TaskStatus.PENDING_DEPENDENCY.value
+            self.task_queue._save_tasks()
+        
+        return task_id
+    
+    def schedule_recurring(
+        self,
+        topic: str,
+        cron_expr: str,
+        platform: str = "wechat",
+        min_length: int = 800,
+        max_length: int = 3000,
+        tags: List[str] = None
+    ) -> str:
+        """
+        添加周期性任务 (Cron 表达式)
+        
+        参考 cron-mastery 的精确调度模式
+        支持的 Cron 表达式格式:
+        - "0 * * *" : 每小时
+        - "0 9 * * *" : 每天早上9点
+        - "0 9 * * 1" : 每周一早上9点
+        """
+        task_id = self.task_queue.add_task(
+            topic=topic,
+            platform=platform,
+            min_length=min_length,
+            max_length=max_length,
+            priority=3,
+            tags=tags
+        )
+        
+        task = self.task_queue.get_task(task_id)
+        if task:
+            task.cron_schedule = cron_expr
+            self.task_queue._save_tasks()
+            logger.info(f"🔄 周期性任务已创建: [{task_id}] {topic[:30]}... (cron: {cron_expr})")
+        
+        return task_id
+
+
 def get_task_queue() -> WritingTaskQueue:
     """获取全局任务队列实例"""
     global _task_queue
     if _task_queue is None:
         _task_queue = WritingTaskQueue()
     return _task_queue
+
+
+def get_scheduler() -> TaskScheduler:
+    """获取全局任务调度器实例"""
+    global _task_queue
+    if _task_queue is None:
+        _task_queue = WritingTaskQueue()
+    return TaskScheduler(_task_queue)

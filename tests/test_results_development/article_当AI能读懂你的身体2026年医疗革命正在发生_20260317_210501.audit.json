@@ -1,0 +1,26 @@
+{
+  "score": 78,
+  "word_count": 3777,
+  "paragraph_count": 114,
+  "sentence_count": 129,
+  "avg_sentence_length": 29,
+  "read_time": "13分钟",
+  "dimensions": {
+    "长度适宜": 62,
+    "结构清晰": 80,
+    "可读性": 100,
+    "标题吸引力": 80,
+    "内容丰富度": 70
+  },
+  "suggestions": [
+    "字数偏多，建议精简到3000字以内",
+    "标题可以更有吸引力（使用疑问句、数字等）",
+    "内容可以更丰富（添加图片、列表、引用等）"
+  ],
+  "ai_issues": [],
+  "standard": {
+    "min": 800,
+    "max": 3000,
+    "ideal": 1500
+  }
+}

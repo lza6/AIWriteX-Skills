@@ -1,0 +1,119 @@
+{
+  "test_run": {
+    "start_time": "2026-03-17T20:35:02.328842",
+    "duration": 8482.320211410522,
+    "total_tests": 15,
+    "passed": 15,
+    "failed": 0,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "name": "配置加载",
+      "status": "pass",
+      "duration": 2.0704538822174072,
+      "details": "Model: kilo-auto/free",
+      "timestamp": "2026-03-17T20:35:04.399827"
+    },
+    {
+      "name": "API连接",
+      "status": "pass",
+      "duration": 3.3816354274749756,
+      "details": "测试成功",
+      "timestamp": "2026-03-17T20:35:07.781462"
+    },
+    {
+      "name": "热点抓取",
+      "status": "pass",
+      "duration": 0.3054077625274658,
+      "details": "数量: 5",
+      "timestamp": "2026-03-17T20:35:08.089469"
+    },
+    {
+      "name": "完整工作流-wechat",
+      "status": "pass",
+      "duration": 1793.7185463905334,
+      "details": "标题: 当AI能“读懂”你的身体：2026年医疗革命正在发生, 字数: 4009",
+      "timestamp": "2026-03-17T21:05:01.808866"
+    },
+    {
+      "name": "质量审计",
+      "status": "pass",
+      "duration": 0.0012466907501220703,
+      "details": "评分: 78",
+      "timestamp": "2026-03-17T21:05:01.816675"
+    },
+    {
+      "name": "去AI化",
+      "status": "pass",
+      "duration": 0.0026922225952148438,
+      "details": "评分: 40",
+      "timestamp": "2026-03-17T21:05:01.821516"
+    },
+    {
+      "name": "HTML封装-modern",
+      "status": "pass",
+      "duration": 0.008778095245361328,
+      "details": "大小: 7741",
+      "timestamp": "2026-03-17T21:05:01.831323"
+    },
+    {
+      "name": "HTML封装-minimal",
+      "status": "pass",
+      "duration": 0.004986763000488281,
+      "details": "大小: 10652",
+      "timestamp": "2026-03-17T21:05:01.837435"
+    },
+    {
+      "name": "图片生成",
+      "status": "pass",
+      "duration": 46.13584113121033,
+      "details": "图片: C:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex\\tests\\test_results_development\\images\\image_1773752701_0_comfy.png",
+      "timestamp": "2026-03-17T21:05:47.973277"
+    },
+    {
+      "name": "完整工作流-xiaohongshu",
+      "status": "pass",
+      "duration": 1848.8886063098907,
+      "details": "标题: 1. AI已经强到这个程度了？文科生15分钟生成小程序不敢信, 字数: 2267",
+      "timestamp": "2026-03-17T21:36:36.863321"
+    },
+    {
+      "name": "HTML封装-modern",
+      "status": "pass",
+      "duration": 0.005557060241699219,
+      "details": "大小: 5512",
+      "timestamp": "2026-03-17T21:36:36.876651"
+    },
+    {
+      "name": "完整工作流-zhihu",
+      "status": "pass",
+      "duration": 2358.5082936286926,
+      "details": "标题: 2024年AI终于开始“干活”了：有人正在悄悄甩开你, 字数: 4957",
+      "timestamp": "2026-03-17T22:15:55.385945"
+    },
+    {
+      "name": "HTML封装-modern",
+      "status": "pass",
+      "duration": 0.012369394302368164,
+      "details": "大小: 8616",
+      "timestamp": "2026-03-17T22:15:55.407079"
+    },
+    {
+      "name": "完整工作流-douyin",
+      "status": "pass",
+      "duration": 2429.22349357605,
+      "details": "标题: 2024年AI黑科技：已故父亲\"复活\"发声？网友泪崩, 字数: 4123",
+      "timestamp": "2026-03-17T22:56:24.631227"
+    },
+    {
+      "name": "HTML封装-modern",
+      "status": "pass",
+      "duration": 0.010193586349487305,
+      "details": "大小: 7827",
+      "timestamp": "2026-03-17T22:56:24.649053"
+    }
+  ],
+  "warnings": [],
+  "errors": []
+}

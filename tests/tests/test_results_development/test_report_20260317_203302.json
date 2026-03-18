@@ -1,0 +1,110 @@
+{
+  "test_run": {
+    "start_time": "2026-03-17T20:33:02.480097",
+    "duration": 0.011553764343261719,
+    "total_tests": 8,
+    "passed": 0,
+    "failed": 8,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "name": "配置加载",
+      "status": "fail",
+      "duration": 0.002076387405395508,
+      "details": "No module named 'core'",
+      "timestamp": "2026-03-17T20:33:02.482173"
+    },
+    {
+      "name": "API连接",
+      "status": "fail",
+      "duration": 0.0012362003326416016,
+      "details": "No module named 'core'",
+      "timestamp": "2026-03-17T20:33:02.483457"
+    },
+    {
+      "name": "热点抓取",
+      "status": "fail",
+      "duration": 0.0015254020690917969,
+      "details": "No module named 'core'",
+      "timestamp": "2026-03-17T20:33:02.484983"
+    },
+    {
+      "name": "完整工作流-wechat",
+      "status": "fail",
+      "duration": 0.001245260238647461,
+      "details": "No module named 'core'",
+      "timestamp": "2026-03-17T20:33:02.486228"
+    },
+    {
+      "name": "图片生成",
+      "status": "fail",
+      "duration": 0.0013647079467773438,
+      "details": "No module named 'tools'",
+      "timestamp": "2026-03-17T20:33:02.487593"
+    },
+    {
+      "name": "完整工作流-xiaohongshu",
+      "status": "fail",
+      "duration": 0.0013484954833984375,
+      "details": "No module named 'core'",
+      "timestamp": "2026-03-17T20:33:02.488941"
+    },
+    {
+      "name": "完整工作流-zhihu",
+      "status": "fail",
+      "duration": 0.0013470649719238281,
+      "details": "No module named 'core'",
+      "timestamp": "2026-03-17T20:33:02.490288"
+    },
+    {
+      "name": "完整工作流-douyin",
+      "status": "fail",
+      "duration": 0.0013616085052490234,
+      "details": "No module named 'core'",
+      "timestamp": "2026-03-17T20:33:02.491650"
+    }
+  ],
+  "warnings": [
+    {
+      "message": "热点抓取失败: No module named 'core'",
+      "timestamp": "2026-03-17T20:33:02.484983"
+    },
+    {
+      "message": "图片生成失败: No module named 'tools'",
+      "timestamp": "2026-03-17T20:33:02.487593"
+    }
+  ],
+  "errors": [
+    {
+      "message": "配置加载失败",
+      "timestamp": "2026-03-17T20:33:02.482221",
+      "exception": "No module named 'core'"
+    },
+    {
+      "message": "API连接失败",
+      "timestamp": "2026-03-17T20:33:02.483457",
+      "exception": "No module named 'core'"
+    },
+    {
+      "message": "工作流异常: 人工智能在医疗领域的应用",
+      "timestamp": "2026-03-17T20:33:02.486228",
+      "exception": "No module named 'core'"
+    },
+    {
+      "message": "工作流异常: 2024年科技发展趋势",
+      "timestamp": "2026-03-17T20:33:02.488941",
+      "exception": "No module named 'core'"
+    },
+    {
+      "message": "工作流异常: 2024年科技发展趋势",
+      "timestamp": "2026-03-17T20:33:02.490288",
+      "exception": "No module named 'core'"
+    },
+    {
+      "message": "工作流异常: 2024年科技发展趋势",
+      "timestamp": "2026-03-17T20:33:02.491650",
+      "exception": "No module named 'core'"
+    }
+  ]
+}

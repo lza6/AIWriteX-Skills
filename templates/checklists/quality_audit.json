@@ -1,0 +1,94 @@
+{
+  "name": "质量审计清单",
+  "description": "E-E-A-T质量评估标准检查",
+  "category": "audit",
+  "items": [
+    {
+      "id": 1,
+      "text": "Experience（经验）检查",
+      "required": true,
+      "checkpoints": [
+        "作者是否有相关领域经验",
+        "是否有亲身经历分享",
+        "经验描述是否真实可信"
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Expertise（专业）检查",
+      "required": true,
+      "checkpoints": [
+        "专业知识准确无误",
+        "引用权威资料来源",
+        "使用专业术语恰当",
+        "有数据支撑观点"
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Authoritativeness（权威性）检查",
+      "required": true,
+      "checkpoints": [
+        "引用来源可靠",
+        "有第三方背书",
+        "机构/专家观点",
+        "历史文章质量"
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Trustworthiness（可信度）检查",
+      "required": true,
+      "checkpoints": [
+        "信息透明可查",
+        "无误导性内容",
+        "广告/赞助披露",
+        "联系方式/About页"
+      ]
+    },
+    {
+      "id": 5,
+      "text": "内容结构检查",
+      "required": true,
+      "checkpoints": [
+        "标题清晰准确",
+        "段落层次分明",
+        "要点突出明显",
+        "总结要点清晰"
+      ]
+    },
+    {
+      "id": 6,
+      "text": "SEO技术检查",
+      "required": false,
+      "checkpoints": [
+        "关键词密度适当",
+        "标题包含关键词",
+        "meta描述完整",
+        "图片优化良好"
+      ]
+    },
+    {
+      "id": 7,
+      "text": "用户体验检查",
+      "required": true,
+      "checkpoints": [
+        "加载速度快",
+        "移动端适配",
+        "阅读流畅舒适",
+        "无广告干扰"
+      ]
+    },
+    {
+      "id": 8,
+      "text": "合规性检查",
+      "required": true,
+      "checkpoints": [
+        "无违规内容",
+        "版权合规",
+        "隐私政策合规",
+        "广告法合规"
+      ]
+    }
+  ]
+}

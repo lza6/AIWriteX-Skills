@@ -78,5 +78,29 @@
     "article_count": 1,
     "first_seen": "2026-03-17T13:37:58.044324",
     "last_used": "2026-03-17T13:37:58.044324"
+  },
+  "84a89242": {
+    "topic": "Artificial Intelligence in Healthcare",
+    "category": "article",
+    "related_topics": [],
+    "article_count": 3,
+    "first_seen": "2026-03-17T15:35:19.976038",
+    "last_used": "2026-03-17T16:21:45.267691"
+  },
+  "ddbe98e6": {
+    "topic": "人工智能在医疗领域的应用",
+    "category": "article",
+    "related_topics": [],
+    "article_count": 1,
+    "first_seen": "2026-03-17T21:05:01.781839",
+    "last_used": "2026-03-17T21:05:01.781839"
+  },
+  "6673d620": {
+    "topic": "2024年科技发展趋势",
+    "category": "article",
+    "related_topics": [],
+    "article_count": 3,
+    "first_seen": "2026-03-17T21:36:36.755086",
+    "last_used": "2026-03-17T22:56:24.464521"
   }
 }

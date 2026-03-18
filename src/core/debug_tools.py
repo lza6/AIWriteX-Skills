@@ -2,19 +2,221 @@
 # -*- coding: utf-8 -*-
 """
 AIWriteX 调试工具集
-借鉴 debug-pro-1.0.0
+借鉴 debug-pro-1.0.0 + capability-evolver
 提供系统化的调试和问题诊断功能
 """
 
 import time
 import json
 import traceback
+import subprocess
+import sys
+import os
 from typing import Dict, List, Any, Optional, Callable
 from dataclasses import dataclass, field
 from datetime import datetime
 from pathlib import Path
 from enum import Enum
 import logging
+
+
+class ErrorType(Enum):
+    """错误类型"""
+    API_ERROR = "api_error"
+    NETWORK_ERROR = "network_error"
+    PARSE_ERROR = "parse_error"
+    FILE_ERROR = "file_error"
+    CONFIG_ERROR = "config_error"
+    UNKNOWN = "unknown"
+
+
+@dataclass
+class ErrorPattern:
+    """错误模式"""
+    error_type: ErrorType
+    pattern: str
+    causes: List[str]
+    fixes: List[str]
+
+
+@dataclass
+class DebugSession:
+    """调试会话"""
+    id: str
+    start_time: str
+    end_time: Optional[str] = None
+    issue: str = ""
+    steps: List[Dict] = field(default_factory=list)
+    findings: List[str] = field(default_factory=list)
+    solution: Optional[str] = None
+    status: str = "active"  # active, resolved, failed
+
+
+class DiagnosticCommands:
+    """
+    [V34] 诊断命令集合
+    参考 debug-pro 的快速诊断命令
+    """
+    
+    @staticmethod
+    def check_port(port: int) -> Dict[str, Any]:
+        """检查端口占用情况"""
+        try:
+            if sys.platform == "win32":
+                result = subprocess.run(
+                    f"netstat -ano | findstr :{port}",
+                    shell=True, capture_output=True, text=True
+                )
+            else:
+                result = subprocess.run(
+                    f"lsof -i :{port}",
+                    shell=True, capture_output=True, text=True
+                )
+            return {"success": True, "output": result.stdout, "port": port}
+        except Exception as e:
+            return {"success": False, "error": str(e), "port": port}
+    
+    @staticmethod
+    def check_process(name: str) -> Dict[str, Any]:
+        """检查进程信息"""
+        try:
+            if sys.platform == "win32":
+                result = subprocess.run(
+                    f"tasklist | findstr {name}",
+                    shell=True, capture_output=True, text=True
+                )
+            else:
+                result = subprocess.run(
+                    f"ps aux | grep {name}",
+                    shell=True, capture_output=True, text=True
+                )
+            return {"success": True, "output": result.stdout, "process": name}
+        except Exception as e:
+            return {"success": False, "error": str(e), "process": name}
+    
+    @staticmethod
+    def check_disk_usage(path: str = ".") -> Dict[str, Any]:
+        """检查磁盘使用情况"""
+        try:
+            if sys.platform == "win32":
+                result = subprocess.run(
+                    f"wmic logicaldisk get size,freespace,caption",
+                    shell=True, capture_output=True, text=True
+                )
+            else:
+                result = subprocess.run(
+                    f"df -h {path}",
+                    shell=True, capture_output=True, text=True
+                )
+            return {"success": True, "output": result.stdout}
+        except Exception as e:
+            return {"success": False, "error": str(e)}
+    
+    @staticmethod
+    def check_network_connectivity(host: str = "8.8.8.8") -> Dict[str, Any]:
+        """检查网络连通性"""
+        try:
+            if sys.platform == "win32":
+                result = subprocess.run(
+                    f"ping -n 1 {host}",
+                    shell=True, capture_output=True, text=True
+                )
+            else:
+                result = subprocess.run(
+                    f"ping -c 1 {host}",
+                    shell=True, capture_output=True, text=True
+                )
+            connected = result.returncode == 0
+            return {"success": True, "connected": connected, "output": result.stdout}
+        except Exception as e:
+            return {"success": False, "error": str(e)}
+    
+    @staticmethod
+    def check_dns(domain: str) -> Dict[str, Any]:
+        """检查DNS解析"""
+        try:
+            if sys.platform == "win32":
+                result = subprocess.run(
+                    f"nslookup {domain}",
+                    shell=True, capture_output=True, text=True
+                )
+            else:
+                result = subprocess.run(
+                    f"dig {domain}",
+                    shell=True, capture_output=True, text=True
+                )
+            return {"success": True, "output": result.stdout, "domain": domain}
+        except Exception as e:
+            return {"success": False, "error": str(e), "domain": domain}
+    
+    @staticmethod
+    def check_api_endpoint(url: str, method: str = "GET") -> Dict[str, Any]:
+        """检查API端点"""
+        try:
+            import urllib.request
+            req = urllib.request.Request(url, method=method)
+            with urllib.request.urlopen(req, timeout=10) as response:
+                return {
+                    "success": True,
+                    "status_code": response.status,
+                    "url": url,
+                    "method": method
+                }
+        except urllib.error.HTTPError as e:
+            return {
+                "success": False,
+                "error": f"HTTP {e.code}: {e.reason}",
+                "url": url,
+                "method": method
+            }
+        except Exception as e:
+            return {
+                "success": False,
+                "error": str(e),
+                "url": url,
+                "method": method
+            }
+    
+    @staticmethod
+    def get_system_resources() -> Dict[str, Any]:
+        """获取系统资源使用情况"""
+        try:
+            import psutil
+            return {
+                "success": True,
+                "cpu_percent": psutil.cpu_percent(interval=1),
+                "memory_percent": psutil.virtual_memory().percent,
+                "disk_percent": psutil.disk_usage('/').percent,
+                "cpu_count": psutil.cpu_count()
+            }
+        except ImportError:
+            # psutil 未安装，使用基础方法
+            return {
+                "success": False,
+                "error": "psutil not installed",
+                "note": "Install psutil for detailed system info"
+            }
+    
+    @staticmethod
+    def check_file_permissions(path: str) -> Dict[str, Any]:
+        """检查文件权限"""
+        try:
+            p = Path(path)
+            if not p.exists():
+                return {"success": False, "error": "Path does not exist", "path": path}
+            
+            stat = p.stat()
+            return {
+                "success": True,
+                "path": path,
+                "is_file": p.is_file(),
+                "is_dir": p.is_dir(),
+                "size": stat.st_size,
+                "mode": oct(stat.st_mode),
+                "modified": datetime.fromtimestamp(stat.st_mtime).isoformat()
+            }
+        except Exception as e:
+            return {"success": False, "error": str(e), "path": path}
 
 
 class ErrorType(Enum):

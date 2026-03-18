@@ -1,0 +1,81 @@
+{
+  "timestamp": "2026-03-17T18:19:41.094404",
+  "tests": [
+    {
+      "name": "config_loading",
+      "status": "passed",
+      "message": "配置加载成功",
+      "details": {
+        "api_url": "https://api.kilo.ai/api/gateway/chat/completions",
+        "model": "kilo-auto/free",
+        "has_key": true
+      },
+      "timestamp": "2026-03-17T18:19:42.246211"
+    },
+    {
+      "name": "llm_connection",
+      "status": "passed",
+      "message": "API连接成功",
+      "details": {
+        "elapsed_time": 5.7920215129852295,
+        "response_length": 47
+      },
+      "timestamp": "2026-03-17T18:19:49.048363"
+    },
+    {
+      "name": "article_generation",
+      "status": "failed",
+      "message": "[API_ERROR] Request failed: HTTPSConnectionPool(host='api.kilo.ai', port=443): Max retries exceeded with url: /api/gateway/chat/completions (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000246B08C2390>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。'))) - Details: {'status_code': None, 'response': None}",
+      "details": {},
+      "timestamp": "2026-03-17T18:20:31.050198"
+    },
+    {
+      "name": "quality_audit",
+      "status": "skipped",
+      "message": "没有测试文章",
+      "details": {},
+      "timestamp": "2026-03-17T18:20:32.056552"
+    },
+    {
+      "name": "humanize",
+      "status": "skipped",
+      "message": "没有测试文章",
+      "details": {},
+      "timestamp": "2026-03-17T18:20:33.077418"
+    },
+    {
+      "name": "html_package",
+      "status": "skipped",
+      "message": "没有测试文章",
+      "details": {},
+      "timestamp": "2026-03-17T18:20:34.092202"
+    },
+    {
+      "name": "context_health",
+      "status": "passed",
+      "message": "上下文健康检查成功",
+      "details": {
+        "score": 0,
+        "level": "red",
+        "token_count": 8000
+      },
+      "timestamp": "2026-03-17T18:20:35.116773"
+    },
+    {
+      "name": "image_generation",
+      "status": "passed",
+      "message": "ComfyUI 连接成功",
+      "details": {
+        "comfyui_host": "127.0.0.1:8000",
+        "status": "connected"
+      },
+      "timestamp": "2026-03-17T18:20:36.448424"
+    }
+  ],
+  "summary": {
+    "total": 8,
+    "passed": 4,
+    "failed": 1,
+    "skipped": 3
+  }
+}

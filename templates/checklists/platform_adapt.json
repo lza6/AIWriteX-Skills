@@ -1,0 +1,91 @@
+{
+  "name": "平台适配清单",
+  "description": "多平台内容适配检查",
+  "category": "platform",
+  "items": [
+    {
+      "id": 1,
+      "text": "公众号 (WeChat) 适配",
+      "required": false,
+      "checkpoints": [
+        "标题 64 字节以内",
+        "封面图 16:9",
+        "正文无外链",
+        "底部二维码",
+        "原创声明"
+      ]
+    },
+    {
+      "id": 2,
+      "text": "小红书 (Xiaohongshu) 适配",
+      "required": false,
+      "checkpoints": [
+        "标题吸睛",
+        "大量emoji",
+        "话题标签 #",
+        "图片拼接",
+        "结尾引导关注"
+      ]
+    },
+    {
+      "id": 3,
+      "text": "知乎 (Zhihu) 适配",
+      "required": false,
+      "checkpoints": [
+        "逻辑严密",
+        "引用理论",
+        "数据支撑",
+        "中立客观",
+        "优质回答结构"
+      ]
+    },
+    {
+      "id": 4,
+      "text": "抖音 (Douyin) 适配",
+      "required": false,
+      "checkpoints": [
+        "黄金3秒开头",
+        "节奏快",
+        "多反转",
+        "口语化表达",
+        "热门BGM"
+      ]
+    },
+    {
+      "id": 5,
+      "text": "今日头条 (Toutiao) 适配",
+      "required": false,
+      "checkpoints": [
+        "时效性强",
+        "客观中立",
+        "信息密度高",
+        "SEO友好",
+        "配图相关"
+      ]
+    },
+    {
+      "id": 6,
+      "text": "百家号 (Baijiahao) 适配",
+      "required": false,
+      "checkpoints": [
+        "关键词丰富",
+        "结构清晰",
+        "百度SEO友好",
+        "热点借势",
+        "内容原创度"
+      ]
+    },
+    {
+      "id": 7,
+      "text": "通用适配检查",
+      "required": true,
+      "checkpoints": [
+        "图片格式兼容",
+        "排版一致性",
+        "品牌调性统一",
+        "CTA引导清晰",
+        "多平台统一风格"
+      ]
+    }
+  ]
+}

@@ -53,5 +53,110 @@
       "Reliability": 60.7,
       "Engagement": 100.0
     }
+  },
+  {
+    "topic": "Artificial Intelligence in Healthcare",
+    "platform": "wechat",
+    "word_count": 2243,
+    "quality_score": 85.0,
+    "created_at": "2026-03-17T15:35:19.971524",
+    "file_path": "output\\20260317_153519_AI医生三秒读懂CT肺癌早筛进入新时代.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 59.8,
+      "Organization": 92.3,
+      "Reliability": 88.1,
+      "Engagement": 100.0
+    }
+  },
+  {
+    "topic": "Artificial Intelligence in Healthcare",
+    "platform": "wechat",
+    "word_count": 3899,
+    "quality_score": 69.0,
+    "created_at": "2026-03-17T15:42:34.017586",
+    "file_path": "output\\20260317_154234_AI读懂CT片后医生反而更紧张了.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 59.8,
+      "Organization": 92.3,
+      "Reliability": 73.8,
+      "Engagement": 50.0
+    }
+  },
+  {
+    "topic": "Artificial Intelligence in Healthcare",
+    "platform": "wechat",
+    "word_count": 6220,
+    "quality_score": 82.9,
+    "created_at": "2026-03-17T16:21:45.265586",
+    "file_path": "output\\20260317_162145_AI早一步发现肿瘤医生该警惕还是欣慰.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 59.8,
+      "Organization": 83.7,
+      "Reliability": 88.1,
+      "Engagement": 100.0
+    }
+  },
+  {
+    "topic": "人工智能在医疗领域的应用",
+    "platform": "wechat",
+    "word_count": 4009,
+    "quality_score": 81.8,
+    "created_at": "2026-03-17T21:05:01.779018",
+    "file_path": "output\\20260317_210501_当AI能读懂你的身体2026年医疗革命正在发生.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 59.8,
+      "Organization": 92.3,
+      "Reliability": 75.0,
+      "Engagement": 100.0
+    }
+  },
+  {
+    "topic": "2024年科技发展趋势",
+    "platform": "xiaohongshu",
+    "word_count": 2267,
+    "quality_score": 87.0,
+    "created_at": "2026-03-17T21:36:36.751238",
+    "file_path": "output\\20260317_213636_1 AI已经强到这个程度了文科生15分钟生成小程序不敢信.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 67.6,
+      "Organization": 92.3,
+      "Reliability": 88.1,
+      "Engagement": 100.0
+    }
+  },
+  {
+    "topic": "2024年科技发展趋势",
+    "platform": "zhihu",
+    "word_count": 4957,
+    "quality_score": 85.0,
+    "created_at": "2026-03-17T22:15:55.185765",
+    "file_path": "output\\20260317_221555_2024年AI终于开始干活了有人正在悄悄甩开你.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 59.8,
+      "Organization": 92.3,
+      "Reliability": 88.1,
+      "Engagement": 100.0
+    }
+  },
+  {
+    "topic": "2024年科技发展趋势",
+    "platform": "douyin",
+    "word_count": 4123,
+    "quality_score": 85.0,
+    "created_at": "2026-03-17T22:56:24.461527",
+    "file_path": "output\\20260317_225624_2024年AI黑科技已故父亲复活发声网友泪崩.html",
+    "tags": [],
+    "quality_details": {
+      "Content": 59.8,
+      "Organization": 92.3,
+      "Reliability": 88.1,
+      "Engagement": 100.0
+    }
   }
 ]

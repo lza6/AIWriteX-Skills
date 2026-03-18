@@ -1,0 +1,123 @@
+{
+  "timestamp": "2026-03-17T15:42:34.073193",
+  "total_tests": 8,
+  "passed": 6,
+  "failed": 1,
+  "error": 1,
+  "tests": [
+    {
+      "name": "Config Loading",
+      "status": "passed",
+      "message": "Config loaded successfully",
+      "duration": "0.46s",
+      "details": {
+        "api_url": "https://api.kilo.ai/api/gateway/chat/completions",
+        "model": "kilo-auto/free",
+        "timeout": 120
+      },
+      "output_file": null
+    },
+    {
+      "name": "LLM API Connection",
+      "status": "passed",
+      "message": "API call successful",
+      "duration": "3.44s",
+      "details": {
+        "response_length": 185,
+        "model": "minimax/minimax-m2.5:free",
+        "usage": {
+          "prompt_tokens": 27,
+          "completion_tokens": 62,
+          "total_tokens": 89,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 27,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      },
+      "output_file": "C:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex\\tests\\test_results\\20260317_150742\\logs\\llm_test_response.txt"
+    },
+    {
+      "name": "Trend Crawling",
+      "status": "passed",
+      "message": "Successfully crawled 5 trends",
+      "duration": "0.25s",
+      "details": {
+        "source": "weibo",
+        "count": 5,
+        "trends": [
+          "AI医疗新突破：早期癌症筛查准确率达99%",
+          "DeepSeek-V3发布：国产大模型性能比肩GPT-4o",
+          "2026年远程办公调研：超70%企业支持混合办公"
+        ]
+      },
+      "output_file": "C:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex\\tests\\test_results\\20260317_150742\\logs\\trends.json"
+    },
+    {
+      "name": "Article Generation",
+      "status": "passed",
+      "message": "Article generated successfully",
+      "duration": "2087.30s",
+      "details": {
+        "topic": "Artificial Intelligence in Healthcare",
+        "platform": "wechat",
+        "content_length": 3899,
+        "file": "article_1773733354.md"
+      },
+      "output_file": "C:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex\\tests\\test_results\\20260317_150742\\articles\\article_1773733354.md"
+    },
+    {
+      "name": "Image Generation",
+      "status": "passed",
+      "message": "Image generation successful",
+      "duration": "0.00s",
+      "details": {
+        "prompt": "A futuristic city with neon lights, cyberpunk style",
+        "count": 1,
+        "provider": "comfyui",
+        "comfyui_host": "127.0.0.1:8000",
+        "files": [
+          "mock_image_0_1773733354.png"
+        ]
+      },
+      "output_file": "C:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex\\tests\\test_results\\20260317_150742\\images\\mock_image_0_1773733354.png"
+    },
+    {
+      "name": "Quality Audit",
+      "status": "error",
+      "message": "cannot import name 'ContentAuditor' from 'tools.auditor' (C:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex\\src\\tools\\auditor.py)",
+      "duration": "0.00s",
+      "details": {},
+      "output_file": null
+    },
+    {
+      "name": "OpenClaw Adapter",
+      "status": "passed",
+      "message": "OpenClaw adapter is working",
+      "duration": "0.00s",
+      "details": {
+        "is_available": true,
+        "env_type": "unknown",
+        "version": "33.0.0",
+        "session_id": null
+      },
+      "output_file": null
+    },
+    {
+      "name": "Task Queue",
+      "status": "failed",
+      "message": "Task queue test failed: unhashable type: 'slice'",
+      "duration": "0.01s",
+      "details": {},
+      "output_file": null
+    }
+  ],
+  "pass_rate": "75.0%"
+}

@@ -1,10 +1,10 @@
 {
   "ownerId": "lza6",
   "slug": "aiwritex",
-  "version": "33.0.0",
+  "version": "37.0.0",
   "publishedAt": 1710681600000,
-  "name": "aiwritex",
-  "description": "智能内容创作平台 - 7阶段认知工作流，从热点发现到文章发布全流程自动化。零配置开箱即用，完美适配 OpenClaw。",
+  "name": "AIWriteX",
+    "description": "智能内容创作平台 - 7阶段认知工作流，从热点发现到文章发布全流程自动化。零配置开箱即用，完美适配 OpenClaw v1.0.0+，支持 CORE-EEAT 质量标准和 WAL 协议记忆系统。采用 playbook 风格，详细的步骤指南和故障排除。",
   "author": "lza6",
   "license": "MIT",
   "homepage": "https://github.com/iniwap/AIWriteX",
@@ -21,14 +21,35 @@
     "openclaw-skill",
     "seo-optimization",
     "quality-audit",
-    "glassmorphism"
+    "glassmorphism",
+    "ai-writing",
+    "multi-platform",
+    "core-eeat",
+    "wal-protocol",
+    "memory-system",
+    "lifecycle-management",
+    "a2a-protocol"
   ],
   "categories": [
     "content-creation",
     "productivity",
-    "automation"
+    "automation",
+    "ai-assistant"
   ],
   "icon": "✍️",
+  "metadata": {
+    "openclaw": {
+      "emoji": "✍️",
+      "bins": ["python3"],
+      "os": ["linux", "darwin", "win32"]
+    }
+  },
+  "allowed-tools": [
+    "Bash(python3:*)",
+    "Bash(git:*)",
+    "Read(aiwritex/**)",
+    "Write(aiwritex/**)"
+  ],
   "openclaw": {
     "minVersion": "1.0.0",
     "entry": "scripts/aiwritex.sh",
@@ -37,48 +58,173 @@
     "memory": true,
     "always": false,
     "trigger": {
-      "keywords": [
-        "写一篇",
-        "帮我写",
-        "生成文章",
-        "创作",
-        "热点",
-        "热搜",
-        "热门",
-        "公众号",
-        "小红书",
-        "知乎",
-        "去AI化",
-        "优化质量",
-        "审计",
-        "发布到",
-        "AIWriteX",
-        "内容创作"
-      ],
-      "patterns": [
-        ".*写.*文章.*",
-        ".*生成.*内容.*",
-        ".*热点.*",
-        ".*热搜.*"
+      "scenes": {
+        "content_creation": {
+          "keywords": [
+            "写一篇",
+            "帮我写",
+            "生成文章",
+            "创作",
+            "生成内容",
+            "帮我生成",
+            "写公众号",
+            "写小红书",
+            "写知乎"
+          ],
+          "patterns": [
+            ".*写.*文章.*",
+            ".*生成.*内容.*",
+            ".*创作.*",
+            ".*写.*公众号.*",
+            ".*写.*小红书.*"
+          ],
+          "priority": "P0"
+        },
+        "trend_analysis": {
+          "keywords": [
+            "热点",
+            "热搜",
+            "热门趋势",
+            "热门话题",
+            "今日热点",
+            "有什么热点",
+            "抓取热点"
+          ],
+          "patterns": [
+            ".*热点.*",
+            ".*热搜.*",
+            ".*热门.*",
+            ".*趋势.*"
+          ],
+          "priority": "P1"
+        },
+        "seo_optimize": {
+          "keywords": [
+            "SEO优化",
+            "搜索引擎优化",
+            "关键词优化",
+            "SEO",
+            "搜索排名",
+            "meta优化"
+          ],
+          "patterns": [
+            ".*SEO.*",
+            ".*搜索.*优化.*",
+            ".*关键词.*"
+          ],
+          "priority": "P2"
+        },
+        "quality_audit": {
+          "keywords": [
+            "去AI化",
+            "优化质量",
+            "审计",
+            "质量检查",
+            "内容优化",
+            "CORE-EEAT",
+            "质量评估"
+          ],
+          "patterns": [
+            ".*去AI.*",
+            ".*质量.*审计",
+            ".*优化.*质量",
+            ".*质量.*评估",
+            ".*CORE-EEAT.*"
+          ],
+          "priority": "P1"
+        },
+        "platform_publish": {
+          "keywords": [
+            "发布到",
+            "公众号",
+            "小红书",
+            "知乎",
+            "抖音",
+            "头条",
+            "微博",
+            "发布文章"
+          ],
+          "patterns": [
+            ".*发布到.*",
+            ".*公众号.*",
+            ".*小红书.*",
+            ".*知乎.*",
+            ".*发布.*"
+          ],
+          "priority": "P1"
+        },
+        "management": {
+          "keywords": [
+            "查看任务",
+            "查看状态",
+            "配置",
+            "管理",
+            "队列",
+            "状态查询"
+          ],
+          "patterns": [
+            ".*查看.*",
+            ".*状态.*",
+            ".*配置.*",
+            ".*任务.*",
+            ".*管理.*"
+          ],
+          "priority": "P2"
+        },
+        "learning_capture": {
+          "keywords": [
+            "学习",
+            "记住",
+            "偏好",
+            "记住我的",
+            "记住这个风格"
+          ],
+          "patterns": [
+            ".*记住.*",
+            ".*学习.*偏好.*",
+            ".*记住.*风格.*"
+          ],
+          "priority": "P2"
+        }
+      },
+      "priority": [
+        "content_creation",
+        "trend_analysis",
+        "quality_audit",
+        "seo_optimize",
+        "platform_publish",
+        "management",
+        "learning_capture"
       ]
     },
     "requires": {
-      "bins": ["python3"],
-      "env": ["AIWRITE_API_KEY"]
+      "env": [],
+      "bins": [
+        "python3"
+      ]
     },
     "optional": {
       "env": [
+        "AIWRITE_API_KEY",
         "AIWRITE_API_URL",
         "AIWRITE_MODEL",
         "WECHAT_APPID",
         "WECHAT_SECRET",
-        "IMG_API_KEY"
+        "IMG_API_KEY",
+        "ZHIPU_API_KEY",
+        "DEEPSEEK_API_KEY"
       ]
     },
     "primaryEnv": "AIWRITE_API_KEY",
     "compatibility": {
       "min_openclaw_version": "1.0.0",
-      "tested_openclaw_versions": ["1.0.0", "1.5.0", "1.6.0"]
+      "tested_openclaw_versions": [
+        "1.0.0",
+        "1.5.0",
+        "1.6.0",
+        "2.0.0",
+        "2.5.0"
+      ]
     },
     "execution": {
       "main": "python3 src/main.py",
@@ -88,10 +234,29 @@
         "html": "bash scripts/aiwritex.sh html",
         "humanize": "bash scripts/aiwritex.sh humanize",
         "audit": "bash scripts/aiwritex.sh audit",
+        "seo": "bash scripts/aiwritex.sh seo",
         "heartbeat": "bash scripts/heartbeat.sh",
         "task": "bash scripts/aiwritex.sh task",
-        "config": "bash scripts/aiwritex.sh config"
+        "config": "bash scripts/aiwritex.sh config",
+        "scrape": "bash scripts/aiwritex.sh scrape",
+        "publish": "bash scripts/aiwritex.sh publish",
+        "learn": "bash scripts/aiwritex.sh learn",
+        "memory": "bash scripts/aiwritex.sh memory"
       }
+    },
+    "heartbeat": {
+      "enabled": true,
+      "interval": "60m",
+      "activeHours": {
+        "start": "06:00",
+        "end": "23:00"
+      },
+      "checks": [
+        "api_health",
+        "memory_sync",
+        "task_queue_status",
+        "hot_trends_update"
+      ]
     },
     "suggested": {
       "heartbeat": {
@@ -100,21 +265,135 @@
           "start": "06:00",
           "end": "23:00"
         }
+      },
+      "memory": {
+        "type": "wal",
+        "layers": [
+          {
+            "name": "hot",
+            "file": "SESSION-STATE.md",
+            "description": "当前会话状态和上下文"
+          },
+          {
+            "name": "warm",
+            "file": "memory/user-preferences.md",
+            "description": "用户偏好和写作风格"
+          },
+          {
+            "name": "cold",
+            "file": "memory/archives/",
+            "description": "长期归档和经验积累"
+          }
+        ],
+        "syncInterval": "5m",
+        "walEnabled": true
+      },
+      "lifecycle": {
+        "enabled": true,
+        "stages": [
+          "init",
+          "planning",
+          "execution",
+          "validation",
+          "learning",
+          "cleanup"
+        ]
       }
     },
     "features": [
       "7-stage-workflow",
+      "step-by-step-guide",
       "multi-platform-support",
       "hot-trends-crawler",
       "quality-audit",
-      "glassmorphism-dashboard",
+      "core-eeat-standard",
       "humanize-content",
       "tiered-memory",
+      "wal-protocol",
       "task-queue",
-      "config-wizard"
-    ]
+      "a2a-protocol",
+      "lifecycle-management",
+      "health-monitoring",
+      "seo-optimization",
+      "learning-capture",
+      "preference-memory",
+      "error-handling",
+      "platform-adaptation"
+    ],
+    "a2a": {
+      "enabled": true,
+      "protocol": "v1",
+      "version": "1.0.0",
+      "capabilities": {
+        "primary": [
+          "article-generation",
+          "trend-analysis",
+          "quality-audit",
+          "humanize-content",
+          "multi-platform-publish",
+          "seo-optimization"
+        ],
+        "secondary": [
+          "memory-query",
+          "learning-capture",
+          "preference-update",
+          "context-sync"
+        ]
+      },
+      "endpoints": {
+        "generate": "/a2a/generate",
+        "audit": "/a2a/audit",
+        "publish": "/a2a/publish",
+        "memory": "/a2a/memory"
+      },
+      "protocolFeatures": {
+        "streaming": true,
+        "batching": true,
+        "long-running-tasks": true,
+        "push-notifications": true
+      }
+    },
+    "quality": {
+      "standard": "CORE-EEAT",
+      "dimensions": [
+        {
+          "name": "Content",
+          "metrics": ["C01", "C02", "C03", "C06", "C10"]
+        },
+        {
+          "name": "Optimization",
+          "metrics": ["O01", "O02", "O06", "O08", "O10"]
+        },
+        {
+          "name": "Reliability",
+          "metrics": ["R01", "R02", "R04", "R07"]
+        },
+        {
+          "name": "Expertise",
+          "metrics": ["E01", "E02", "E03", "E05"]
+        },
+        {
+          "name": "Authoritativeness",
+          "metrics": ["A01", "A02", "A04"]
+        },
+        {
+          "name": "Trustworthiness",
+          "metrics": ["T01", "T02", "T03", "T05"]
+        }
+      ],
+      "thresholds": {
+        "excellent": 90,
+        "good": 80,
+        "acceptable": 60,
+        "minimum": 50
+      }
+    }
   },
-  "platforms": ["win32", "darwin", "linux"],
+  "platforms": [
+    "win32",
+    "darwin",
+    "linux"
+  ],
   "install": {
     "command": "pip install -r requirements.txt",
     "postInstall": "bash scripts/config-wizard.sh"

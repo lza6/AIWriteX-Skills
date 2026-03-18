@@ -49,8 +49,12 @@ def generate_images(prompt: str, count: int = 1, size: str = "1024x1024",
     api_key = os.environ.get('IMAGE_API_KEY', '')
     provider = os.environ.get('IMAGE_PROVIDER', 'modelscope')
     
-    if not api_key:
-        print(f"⚠️ 未配置IMAGE_API_KEY，生成模拟图片 (风格: {style})")
+    # ComfyUI 不需要 API Key，只需要配置 provider 和 host
+    if provider == 'comfyui':
+        comfy_host = os.environ.get('COMFYUI_HOST', '127.0.0.1:8000')
+        print(f"[ComfyUI] Using local ComfyUI at {comfy_host}")
+    elif not api_key:
+        print(f"[!] No IMAGE_API_KEY configured, generating mock images (style: {style})")
         # 返回模拟路径
         return [output_dir / f"mock_image_{i}_{int(time.time())}.png" 
                 for i in range(count)]
@@ -67,7 +71,7 @@ def generate_images(prompt: str, count: int = 1, size: str = "1024x1024",
             output_path = output_path.absolute() # 使用绝对路径
             
             # [Phase 10] 实时进度反馈
-            progress_msg = f"🖼️ 正在生成第 {i+1}/{count} 张图片..."
+            progress_msg = f"[Image] Generating {i+1}/{count}..."
             print(f"  > {progress_msg}")
             
             # 根据provider调用不同API
@@ -88,12 +92,12 @@ def generate_images(prompt: str, count: int = 1, size: str = "1024x1024",
             
             if success:
                 generated_images.append(output_path)
-                print(f"✅ 生成图片: {output_path.name}")
+                print(f"[OK] Generated: {output_path.name}")
             else:
-                print(f"❌ 图片 {i+1} 生成失败")
+                print(f"[X] Image {i+1} generation failed")
                 
         except Exception as e:
-            print(f"❌ 生成异常: {e}")
+            print(f"[ERROR] Generation error: {e}")
     
     return generated_images
 
@@ -250,7 +254,7 @@ def _generate_comfyui(prompt: str, size: str, output_path: Path, host: str) -> b
         prompt_id = response.json().get('prompt_id')
         
         # 2. 轮询状态 (简单轮询)
-        print(f"⌛ ComfyUI 正在生成 (ID: {prompt_id})...")
+        print(f"[ComfyUI] Processing (ID: {prompt_id})...")
         history_url = f"http://{host}/history/{prompt_id}"
         
         max_retries = 30

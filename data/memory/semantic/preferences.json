@@ -1,5 +1,5 @@
 {
-  "platform": "wechat",
+  "platform": "douyin",
   "min_length": 800,
   "max_length": 3000,
   "style": "professional",
@@ -13,7 +13,10 @@
     "未来十年的AI趋势",
     "测试AI写作",
     "AI发展趋势",
-    "AI大模型发展"
+    "AI大模型发展",
+    "Artificial Intelligence in Healthcare",
+    "人工智能在医疗领域的应用",
+    "2024年科技发展趋势"
   ],
-  "updated_at": "2026-03-17T13:37:58.045322"
+  "updated_at": "2026-03-17T22:56:24.465768"
 }

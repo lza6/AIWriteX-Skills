@@ -2,6 +2,51 @@ from typing import Dict, Optional, List
 
 import random
 
+# 导入所有爬虫类
+from .base import BaseSpider
+from .weibo import WeiboSpider
+from .wangyi import WangYi
+from .tengxunxinwen import TenXuNews
+from .souhu import SouHu
+from .pengpai import PengPai
+from .ithome import ITHome
+from .xinlang import XinLangGuoJi
+from .google_news import GoogleNewsRSS
+from .douyin import DouyinSpider
+from .bbc import BBCChinese
+from .hotrank_api import HotRankAggregator, HotRankSpider
+
+# 爬虫注册表
+SPIDER_REGISTRY: Dict[str, type] = {
+    "weibo": WeiboSpider,
+    "wangyi": WangYi,
+    "tengxun": TenXuNews,
+    "souhu": SouHu,
+    "pengpai": PengPai,
+    "ithome": ITHome,
+    "xinlang": XinLangGuoJi,
+    "google": GoogleNewsRSS,
+    "douyin": DouyinSpider,
+    "bbc": BBCChinese,
+    "hotrank": HotRankAggregator,
+}
+
+# 兼容旧版
+SPIDER_REGISTRY_ALIAS = {
+    "微博": "weibo",
+    "网易": "wangyi",
+    "腾讯": "tengxun",
+    "搜狐": "souhu",
+    "澎湃": "pengpai",
+    "IT之家": "ithome",
+    "新浪": "xinlang",
+    "谷歌": "google",
+    "抖音": "douyin",
+    "bbc": "bbc",
+    "热点聚合": "hotrank",
+}
+
+
 class BasicScraper:
     """A basic scraper for testing logic flow"""
     def __init__(self, source: str):
@@ -18,6 +63,19 @@ class BasicScraper:
         ]
         return topics[:limit]
 
+
 def get_scraper(source: str = "general"):
     """Factory to get a scraper instance"""
     return BasicScraper(source)
+
+
+def get_spider(name: str) -> Optional[type]:
+    """Get spider class by name"""
+    # 尝试直接获取
+    if name in SPIDER_REGISTRY:
+        return SPIDER_REGISTRY[name]
+    # 尝试通过别名获取
+    if name in SPIDER_REGISTRY_ALIAS:
+        alias = SPIDER_REGISTRY_ALIAS[name]
+        return SPIDER_REGISTRY.get(alias)
+    return None

@@ -1,0 +1,134 @@
+{
+  "timestamp": "2026-03-17T16:21:45.323691",
+  "total_tests": 8,
+  "passed": 8,
+  "failed": 0,
+  "error": 0,
+  "tests": [
+    {
+      "name": "Config Loading",
+      "status": "passed",
+      "message": "Config loaded successfully",
+      "duration": "0.56s",
+      "details": {
+        "api_url": "https://api.kilo.ai/api/gateway/chat/completions",
+        "model": "kilo-auto/free",
+        "timeout": 120
+      },
+      "output_file": null
+    },
+    {
+      "name": "LLM API Connection",
+      "status": "passed",
+      "message": "API call successful",
+      "duration": "4.72s",
+      "details": {
+        "response_length": 185,
+        "model": "minimax/minimax-m2.5:free",
+        "usage": {
+          "prompt_tokens": 27,
+          "completion_tokens": 67,
+          "total_tokens": 94,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 32,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      },
+      "output_file": "C:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex\\tests\\test_results\\20260317_154658\\logs\\llm_test_response.txt"
+    },
+    {
+      "name": "Trend Crawling",
+      "status": "passed",
+      "message": "Successfully crawled 5 trends",
+      "duration": "0.24s",
+      "details": {
+        "source": "weibo",
+        "count": 5,
+        "trends": [
+          "AI医疗新突破：早期癌症筛查准确率达99%",
+          "DeepSeek-V3发布：国产大模型性能比肩GPT-4o",
+          "2026年远程办公调研：超70%企业支持混合办公"
+        ]
+      },
+      "output_file": "C:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex\\tests\\test_results\\20260317_154658\\logs\\trends.json"
+    },
+    {
+      "name": "Article Generation",
+      "status": "passed",
+      "message": "Article generated successfully",
+      "duration": "2080.92s",
+      "details": {
+        "topic": "Artificial Intelligence in Healthcare",
+        "platform": "wechat",
+        "content_length": 6220,
+        "file": "article_1773735705.md"
+      },
+      "output_file": "C:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex\\tests\\test_results\\20260317_154658\\articles\\article_1773735705.md"
+    },
+    {
+      "name": "Image Generation",
+      "status": "passed",
+      "message": "Image generation successful",
+      "duration": "0.00s",
+      "details": {
+        "prompt": "A futuristic city with neon lights, cyberpunk style",
+        "count": 1,
+        "provider": "comfyui",
+        "comfyui_host": "127.0.0.1:8000",
+        "files": [
+          "mock_image_0_1773735705.png"
+        ]
+      },
+      "output_file": "C:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex\\tests\\test_results\\20260317_154658\\images\\mock_image_0_1773735705.png"
+    },
+    {
+      "name": "Quality Audit",
+      "status": "passed",
+      "message": "Quality audit completed",
+      "duration": "0.00s",
+      "details": {
+        "score": 48,
+        "issues": 5,
+        "suggestions": [
+          "字数偏少，建议扩充到800字以上",
+          "段落较少，建议增加分段以提升可读性",
+          "句子较长，建议拆分长句"
+        ]
+      },
+      "output_file": "C:\\Users\\Administrator.DESKTOP-EGNE9ND\\Desktop\\skills开发\\aiwritex\\tests\\test_results\\20260317_154658\\logs\\audit_result.json"
+    },
+    {
+      "name": "OpenClaw Adapter",
+      "status": "passed",
+      "message": "OpenClaw adapter is working",
+      "duration": "0.00s",
+      "details": {
+        "is_available": true,
+        "env_type": "unknown",
+        "version": "33.0.0",
+        "session_id": null
+      },
+      "output_file": null
+    },
+    {
+      "name": "Task Queue",
+      "status": "passed",
+      "message": "Task queue is working",
+      "duration": "0.01s",
+      "details": {
+        "task_id": "d1f52037",
+        "total_tasks": 23
+      },
+      "output_file": null
+    }
+  ],
+  "pass_rate": "100.0%"
+}
