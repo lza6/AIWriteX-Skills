@@ -206,6 +206,20 @@ python src/main.py scrape --topic "AI医疗" --types data,case,quote
 - **权威性**: 来自可信来源
 - **可读性**: 易于理解
 
+### 3.4 X/Twitter 素材包（可选）
+
+当选题需要海外社媒观点、竞品舆情或账号动态时，可以让用户提供已经审核过的
+X/Twitter 素材包。素材包可以来自 TweetClaw 等 OpenClaw 工具的搜索、回复检索、
+账号摘要、监控或导出结果。
+
+使用边界：
+
+- 只把素材包作为写作证据，不自动发布、回复、关注或改动账号
+- 不接收或转存 cookies、session、API key、登录截图等敏感材料
+- 对素材中的用户名、链接、时间和原文做来源标注，避免把观点当事实
+- 任何 TweetClaw 写入类动作都必须留在 TweetClaw/OpenClaw 的确认流程里
+- 发布前仍执行 Step 7 的平台确认，不用素材来源替代用户确认
+
 ---
 
 ## Step 4: 智能写作
